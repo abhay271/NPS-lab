@@ -1,0 +1,87 @@
+{
+  "project": {
+    "name": "Secure TCP Stego Transfer",
+    "languages": [
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Markdown",
+      "JSON"
+    ],
+    "frameworks": [
+      "Express",
+      "Socket.IO",
+      "React",
+      "Vite"
+    ],
+    "description": "Full-stack demonstration of secure message delivery through AES-GCM encryption, P-256 ECDH key exchange, PNG RGB LSB steganography, SHA-256 integrity checks, framed TCP transport, and live React dashboards.",
+    "analyzedAt": "2026-06-24T16:45:51.483Z",
+    "gitCommitHash": "397298d947caa9f792d451bc988bf0038a65f9c6"
+  },
+  "files": {
+    "total": 45,
+    "filteredByIgnore": 7,
+    "byCategory": {
+      "code": 38,
+      "config": 3,
+      "markup": 2,
+      "docs": 2
+    }
+  },
+  "stats": {
+    "totalNodes": 124,
+    "totalEdges": 144,
+    "totalLayers": 5,
+    "tourSteps": 6,
+    "nodeTypes": {
+      "file": 40,
+      "config": 3,
+      "function": 79,
+      "document": 2
+    },
+    "edgeTypes": {
+      "contains": 79,
+      "imports": 44,
+      "routes": 2,
+      "configures": 1,
+      "calls": 16,
+      "writes_to": 1,
+      "subscribes": 1
+    }
+  },
+  "layers": [
+    {
+      "name": "Backend Runtime",
+      "count": 17
+    },
+    {
+      "name": "Frontend Dashboard",
+      "count": 22
+    },
+    {
+      "name": "Project Documentation",
+      "count": 2
+    },
+    {
+      "name": "Workspace Analysis Config",
+      "count": 2
+    },
+    {
+      "name": "Runtime Artifacts",
+      "count": 2
+    }
+  ],
+  "tourSteps": 6,
+  "warnings": [
+    "Node 'file:.understand-anything/.understandignore' has no edges (orphan)",
+    "Node 'config:.understand-anything/config.json' has no edges (orphan)",
+    "Node 'file:backend/outputs/.gitkeep' has no edges (orphan)",
+    "Node 'config:backend/package.json' has no edges (orphan)",
+    "Node 'file:backend/uploads/.gitkeep' has no edges (orphan)",
+    "Node 'file:frontend/index.html' has no edges (orphan)",
+    "Node 'config:frontend/package.json' has no edges (orphan)",
+    "Node 'file:frontend/vite.config.js' has no edges (orphan)",
+    "Node 'document:PROJECT_PHASES.md' has no edges (orphan)",
+    "Node 'document:README.md' has no edges (orphan)"
+  ]
+}

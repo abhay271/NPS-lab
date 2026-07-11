@@ -1,0 +1,71 @@
+[
+  {
+    "order": 1,
+    "title": "Project Overview",
+    "description": "Start with the README to understand the secure PNG steganography transfer demo, its sender-to-receiver architecture, and the verification pipeline.",
+    "nodeIds": [
+      "document:README.md",
+      "document:PROJECT_PHASES.md"
+    ]
+  },
+  {
+    "order": 2,
+    "title": "Application Entry Points",
+    "description": "Inspect how the backend exposes HTTP and Socket.IO services and how the frontend mounts the React dashboard shell.",
+    "nodeIds": [
+      "file:backend/src/server.js",
+      "file:frontend/src/main.jsx",
+      "file:frontend/src/App.jsx"
+    ]
+  },
+  {
+    "order": 3,
+    "title": "Sender Pipeline",
+    "description": "Follow the sender route from request validation through ECDH, AES-GCM encryption, PNG capacity checks, LSB embedding, visualizations, and TCP dispatch.",
+    "nodeIds": [
+      "file:backend/src/routes/sender.routes.js",
+      "file:backend/src/crypto/ecdh.js",
+      "file:backend/src/crypto/aes.js",
+      "file:backend/src/stego/capacity.js",
+      "file:backend/src/stego/lsb.js",
+      "file:backend/src/stego/visualization.js",
+      "file:backend/src/tcp/tcpSender.js"
+    ]
+  },
+  {
+    "order": 4,
+    "title": "TCP Framing And Receiver",
+    "description": "Learn how framed metadata and chunks are encoded, parsed from the TCP byte stream, persisted, hash-verified, extracted, decrypted, and broadcast as live progress.",
+    "nodeIds": [
+      "file:backend/src/tcp/framing.js",
+      "file:backend/src/tcp/tcpReceiver.js",
+      "file:backend/src/store/transferStore.js",
+      "file:backend/src/crypto/hash.js",
+      "file:backend/src/utils/fileUtils.js"
+    ]
+  },
+  {
+    "order": 5,
+    "title": "Receiver Control API",
+    "description": "Review the receiver REST surface for starting and stopping the TCP server, exposing the public key, reading status, and running tamper checks.",
+    "nodeIds": [
+      "file:backend/src/routes/receiver.routes.js",
+      "file:backend/src/utils/tamper.js"
+    ]
+  },
+  {
+    "order": 6,
+    "title": "Frontend Workflows",
+    "description": "Connect the React dashboards to the backend APIs and live Socket.IO updates, then inspect the cards that present capacity, hashes, chunks, network metrics, stego visualization, and tamper results.",
+    "nodeIds": [
+      "file:frontend/src/pages/SenderDashboard.jsx",
+      "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "file:frontend/src/services/api.js",
+      "file:frontend/src/services/socket.js",
+      "file:frontend/src/components/CapacityAnalysisCard.jsx",
+      "file:frontend/src/components/StegoVisualizationCard.jsx",
+      "file:frontend/src/components/TamperDetectionCard.jsx",
+      "file:frontend/src/components/MultiClientTable.jsx"
+    ]
+  }
+]

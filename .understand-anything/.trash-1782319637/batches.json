@@ -1,0 +1,420 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 45,
+  "totalBatches": 2,
+  "exportsByPath": {
+    ".understand-anything/.understandignore": [],
+    "backend/outputs/.gitkeep": [],
+    "backend/src/crypto/aes.js": [],
+    "backend/src/crypto/ecdh.js": [],
+    "backend/src/crypto/hash.js": [],
+    "backend/src/routes/receiver.routes.js": [],
+    "backend/src/routes/sender.routes.js": [],
+    "backend/src/server.js": [],
+    "backend/src/stego/capacity.js": [],
+    "backend/src/stego/lsb.js": [],
+    "backend/src/stego/visualization.js": [],
+    "backend/src/store/transferStore.js": [],
+    "backend/src/tcp/framing.js": [],
+    "backend/src/tcp/tcpReceiver.js": [],
+    "backend/src/tcp/tcpSender.js": [],
+    "backend/src/utils/fileUtils.js": [],
+    "backend/src/utils/id.js": [],
+    "backend/src/utils/tamper.js": [],
+    "backend/uploads/.gitkeep": [],
+    "frontend/src/App.jsx": [
+      "App"
+    ],
+    "frontend/src/components/CapacityAnalysisCard.jsx": [
+      "CapacityAnalysisCard"
+    ],
+    "frontend/src/components/ChangedBitTable.jsx": [
+      "ChangedBitTable"
+    ],
+    "frontend/src/components/ChunkLogTable.jsx": [
+      "ChunkLogTable"
+    ],
+    "frontend/src/components/EncryptedMessageCard.jsx": [
+      "EncryptedMessageCard"
+    ],
+    "frontend/src/components/HashVerificationCard.jsx": [
+      "HashVerificationCard"
+    ],
+    "frontend/src/components/MultiClientTable.jsx": [
+      "MultiClientTable"
+    ],
+    "frontend/src/components/NetworkAnalyticsCard.jsx": [
+      "NetworkAnalyticsCard"
+    ],
+    "frontend/src/components/ReceivedImageCard.jsx": [
+      "ReceivedImageCard"
+    ],
+    "frontend/src/components/SenderHashCard.jsx": [
+      "SenderHashCard"
+    ],
+    "frontend/src/components/StegoVisualizationCard.jsx": [
+      "StegoVisualizationCard"
+    ],
+    "frontend/src/components/TamperDetectionCard.jsx": [
+      "TamperDetectionCard"
+    ],
+    "frontend/src/main.jsx": [],
+    "frontend/src/pages/ReceiverDashboard.jsx": [
+      "ReceiverDashboard"
+    ],
+    "frontend/src/pages/SenderDashboard.jsx": [
+      "SenderDashboard"
+    ],
+    "frontend/src/services/api.js": [
+      "getHealth",
+      "sendStegoImage",
+      "startReceiver",
+      "stopReceiver",
+      "getReceiverStatus",
+      "simulateTamper"
+    ],
+    "frontend/src/services/socket.js": [
+      "socket"
+    ],
+    "frontend/src/utils/format.js": [
+      "formatBytes",
+      "formatTimestamp",
+      "isValidPort"
+    ],
+    "frontend/vite.config.js": []
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": ".understand-anything/.understandignore",
+          "language": "unknown",
+          "sizeLines": 34,
+          "fileCategory": "code"
+        },
+        {
+          "path": ".understand-anything/config.json",
+          "language": "json",
+          "sizeLines": 1,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/outputs/.gitkeep",
+          "language": "unknown",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/package.json",
+          "language": "json",
+          "sizeLines": 21,
+          "fileCategory": "config"
+        },
+        {
+          "path": "backend/src/crypto/aes.js",
+          "language": "javascript",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/crypto/ecdh.js",
+          "language": "javascript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/crypto/hash.js",
+          "language": "javascript",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/routes/receiver.routes.js",
+          "language": "javascript",
+          "sizeLines": 57,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/routes/sender.routes.js",
+          "language": "javascript",
+          "sizeLines": 294,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/server.js",
+          "language": "javascript",
+          "sizeLines": 51,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/stego/capacity.js",
+          "language": "javascript",
+          "sizeLines": 47,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/stego/lsb.js",
+          "language": "javascript",
+          "sizeLines": 141,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/stego/visualization.js",
+          "language": "javascript",
+          "sizeLines": 89,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/store/transferStore.js",
+          "language": "javascript",
+          "sizeLines": 125,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/tcp/framing.js",
+          "language": "javascript",
+          "sizeLines": 150,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/tcp/tcpReceiver.js",
+          "language": "javascript",
+          "sizeLines": 390,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/tcp/tcpSender.js",
+          "language": "javascript",
+          "sizeLines": 89,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/utils/fileUtils.js",
+          "language": "javascript",
+          "sizeLines": 39,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/utils/id.js",
+          "language": "javascript",
+          "sizeLines": 7,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/src/utils/tamper.js",
+          "language": "javascript",
+          "sizeLines": 46,
+          "fileCategory": "code"
+        },
+        {
+          "path": "backend/uploads/.gitkeep",
+          "language": "unknown",
+          "sizeLines": 1,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/index.html",
+          "language": "html",
+          "sizeLines": 12,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/package.json",
+          "language": "json",
+          "sizeLines": 21,
+          "fileCategory": "config"
+        },
+        {
+          "path": "frontend/src/App.jsx",
+          "language": "javascript",
+          "sizeLines": 90,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/CapacityAnalysisCard.jsx",
+          "language": "javascript",
+          "sizeLines": 63,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".understand-anything/.understandignore": [],
+        ".understand-anything/config.json": [],
+        "backend/outputs/.gitkeep": [],
+        "backend/package.json": [],
+        "backend/src/crypto/aes.js": [],
+        "backend/src/crypto/ecdh.js": [],
+        "backend/src/crypto/hash.js": [],
+        "backend/src/routes/receiver.routes.js": [],
+        "backend/src/routes/sender.routes.js": [],
+        "backend/src/server.js": [],
+        "backend/src/stego/capacity.js": [],
+        "backend/src/stego/lsb.js": [],
+        "backend/src/stego/visualization.js": [],
+        "backend/src/store/transferStore.js": [],
+        "backend/src/tcp/framing.js": [],
+        "backend/src/tcp/tcpReceiver.js": [],
+        "backend/src/tcp/tcpSender.js": [],
+        "backend/src/utils/fileUtils.js": [],
+        "backend/src/utils/id.js": [],
+        "backend/src/utils/tamper.js": [],
+        "backend/uploads/.gitkeep": [],
+        "frontend/index.html": [],
+        "frontend/package.json": [],
+        "frontend/src/App.jsx": [],
+        "frontend/src/components/CapacityAnalysisCard.jsx": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "frontend/src/components/ChangedBitTable.jsx",
+          "language": "javascript",
+          "sizeLines": 63,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ChunkLogTable.jsx",
+          "language": "javascript",
+          "sizeLines": 36,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/EncryptedMessageCard.jsx",
+          "language": "javascript",
+          "sizeLines": 64,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/HashVerificationCard.jsx",
+          "language": "javascript",
+          "sizeLines": 49,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/MultiClientTable.jsx",
+          "language": "javascript",
+          "sizeLines": 101,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/NetworkAnalyticsCard.jsx",
+          "language": "javascript",
+          "sizeLines": 82,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/ReceivedImageCard.jsx",
+          "language": "javascript",
+          "sizeLines": 26,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/SenderHashCard.jsx",
+          "language": "javascript",
+          "sizeLines": 25,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/StegoVisualizationCard.jsx",
+          "language": "javascript",
+          "sizeLines": 130,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/components/TamperDetectionCard.jsx",
+          "language": "javascript",
+          "sizeLines": 81,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/main.jsx",
+          "language": "javascript",
+          "sizeLines": 11,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/ReceiverDashboard.jsx",
+          "language": "javascript",
+          "sizeLines": 208,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/pages/SenderDashboard.jsx",
+          "language": "javascript",
+          "sizeLines": 209,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/services/api.js",
+          "language": "javascript",
+          "sizeLines": 48,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/services/socket.js",
+          "language": "javascript",
+          "sizeLines": 5,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/src/styles.css",
+          "language": "css",
+          "sizeLines": 637,
+          "fileCategory": "markup"
+        },
+        {
+          "path": "frontend/src/utils/format.js",
+          "language": "javascript",
+          "sizeLines": 24,
+          "fileCategory": "code"
+        },
+        {
+          "path": "frontend/vite.config.js",
+          "language": "javascript",
+          "sizeLines": 21,
+          "fileCategory": "code"
+        },
+        {
+          "path": "PROJECT_PHASES.md",
+          "language": "markdown",
+          "sizeLines": 465,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 229,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "frontend/src/components/ChangedBitTable.jsx": [],
+        "frontend/src/components/ChunkLogTable.jsx": [],
+        "frontend/src/components/EncryptedMessageCard.jsx": [],
+        "frontend/src/components/HashVerificationCard.jsx": [],
+        "frontend/src/components/MultiClientTable.jsx": [],
+        "frontend/src/components/NetworkAnalyticsCard.jsx": [],
+        "frontend/src/components/ReceivedImageCard.jsx": [],
+        "frontend/src/components/SenderHashCard.jsx": [],
+        "frontend/src/components/StegoVisualizationCard.jsx": [],
+        "frontend/src/components/TamperDetectionCard.jsx": [],
+        "frontend/src/main.jsx": [],
+        "frontend/src/pages/ReceiverDashboard.jsx": [],
+        "frontend/src/pages/SenderDashboard.jsx": [],
+        "frontend/src/services/api.js": [],
+        "frontend/src/services/socket.js": [],
+        "frontend/src/styles.css": [],
+        "frontend/src/utils/format.js": [],
+        "frontend/vite.config.js": [],
+        "PROJECT_PHASES.md": [],
+        "README.md": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

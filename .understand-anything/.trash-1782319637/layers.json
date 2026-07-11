@@ -1,0 +1,82 @@
+[
+  {
+    "id": "layer:backend-runtime",
+    "name": "Backend Runtime",
+    "description": "Express, Socket.IO, REST routes, TCP transport, cryptography, PNG steganography, transfer state, file utilities, and backend package configuration.",
+    "nodeIds": [
+      "config:backend/package.json",
+      "file:backend/src/crypto/aes.js",
+      "file:backend/src/crypto/ecdh.js",
+      "file:backend/src/crypto/hash.js",
+      "file:backend/src/routes/receiver.routes.js",
+      "file:backend/src/routes/sender.routes.js",
+      "file:backend/src/server.js",
+      "file:backend/src/stego/capacity.js",
+      "file:backend/src/stego/lsb.js",
+      "file:backend/src/stego/visualization.js",
+      "file:backend/src/store/transferStore.js",
+      "file:backend/src/tcp/framing.js",
+      "file:backend/src/tcp/tcpReceiver.js",
+      "file:backend/src/tcp/tcpSender.js",
+      "file:backend/src/utils/fileUtils.js",
+      "file:backend/src/utils/id.js",
+      "file:backend/src/utils/tamper.js"
+    ]
+  },
+  {
+    "id": "layer:frontend-dashboard",
+    "name": "Frontend Dashboard",
+    "description": "React/Vite shell, sender and receiver dashboards, UI components, API client, Socket.IO client, formatting utilities, styling, and frontend package configuration.",
+    "nodeIds": [
+      "file:frontend/index.html",
+      "config:frontend/package.json",
+      "file:frontend/src/App.jsx",
+      "file:frontend/src/components/CapacityAnalysisCard.jsx",
+      "file:frontend/src/components/ChangedBitTable.jsx",
+      "file:frontend/src/components/ChunkLogTable.jsx",
+      "file:frontend/src/components/EncryptedMessageCard.jsx",
+      "file:frontend/src/components/HashVerificationCard.jsx",
+      "file:frontend/src/components/MultiClientTable.jsx",
+      "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "file:frontend/src/components/ReceivedImageCard.jsx",
+      "file:frontend/src/components/SenderHashCard.jsx",
+      "file:frontend/src/components/StegoVisualizationCard.jsx",
+      "file:frontend/src/components/TamperDetectionCard.jsx",
+      "file:frontend/src/main.jsx",
+      "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "file:frontend/src/pages/SenderDashboard.jsx",
+      "file:frontend/src/services/api.js",
+      "file:frontend/src/services/socket.js",
+      "file:frontend/src/styles.css",
+      "file:frontend/src/utils/format.js",
+      "file:frontend/vite.config.js"
+    ]
+  },
+  {
+    "id": "layer:project-docs",
+    "name": "Project Documentation",
+    "description": "README and phase documentation that explain the secure transfer architecture, TCP framing, crypto pipeline, setup, and planned enhancements.",
+    "nodeIds": [
+      "document:PROJECT_PHASES.md",
+      "document:README.md"
+    ]
+  },
+  {
+    "id": "layer:workspace-analysis-config",
+    "name": "Workspace Analysis Config",
+    "description": "Understand Anything local configuration and generated ignore rules used to keep the knowledge graph focused on project source files.",
+    "nodeIds": [
+      "file:.understand-anything/.understandignore",
+      "config:.understand-anything/config.json"
+    ]
+  },
+  {
+    "id": "layer:runtime-artifacts",
+    "name": "Runtime Artifacts",
+    "description": "Tracked placeholder files that keep backend upload and output directories present for runtime-generated PNG assets.",
+    "nodeIds": [
+      "file:backend/outputs/.gitkeep",
+      "file:backend/uploads/.gitkeep"
+    ]
+  }
+]

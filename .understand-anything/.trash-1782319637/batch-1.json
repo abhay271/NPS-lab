@@ -1,0 +1,1989 @@
+{
+  "nodes": [
+    {
+      "id": "file:.understand-anything/.understandignore",
+      "type": "file",
+      "name": ".understandignore",
+      "filePath": ".understand-anything/.understandignore",
+      "summary": ".understand-anything/.understandignore is a unknown source file in the secure TCP stego transfer application.",
+      "language": "unknown",
+      "complexity": "simple",
+      "tags": [
+        "unknown"
+      ]
+    },
+    {
+      "id": "config:.understand-anything/config.json",
+      "type": "config",
+      "name": "config.json",
+      "filePath": ".understand-anything/config.json",
+      "summary": ".understand-anything/config.json configures dependencies or tooling for the secure TCP stego transfer project.",
+      "language": "json",
+      "complexity": "simple",
+      "tags": [
+        "config"
+      ]
+    },
+    {
+      "id": "file:backend/outputs/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "backend/outputs/.gitkeep",
+      "summary": "backend/outputs/.gitkeep is a unknown source file in the secure TCP stego transfer application.",
+      "language": "unknown",
+      "complexity": "simple",
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "config:backend/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "backend/package.json",
+      "summary": "backend/package.json configures dependencies or tooling for the secure TCP stego transfer project.",
+      "language": "json",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "config"
+      ]
+    },
+    {
+      "id": "file:backend/src/crypto/aes.js",
+      "type": "file",
+      "name": "aes.js",
+      "filePath": "backend/src/crypto/aes.js",
+      "summary": "AES-256-GCM encryption and decryption helpers with key validation, random nonce generation, and authentication tags.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto"
+      ]
+    },
+    {
+      "id": "function:backend/src/crypto/aes.js:validateKey",
+      "type": "function",
+      "name": "validateKey",
+      "filePath": "backend/src/crypto/aes.js",
+      "summary": "validateKey is defined in backend/src/crypto/aes.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/crypto/aes.js:encryptAesGcm",
+      "type": "function",
+      "name": "encryptAesGcm",
+      "filePath": "backend/src/crypto/aes.js",
+      "summary": "encryptAesGcm is defined in backend/src/crypto/aes.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/crypto/aes.js:decryptAesGcm",
+      "type": "function",
+      "name": "decryptAesGcm",
+      "filePath": "backend/src/crypto/aes.js",
+      "summary": "decryptAesGcm is defined in backend/src/crypto/aes.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/crypto/ecdh.js",
+      "type": "file",
+      "name": "ecdh.js",
+      "filePath": "backend/src/crypto/ecdh.js",
+      "summary": "P-256 ECDH keypair generation and shared-key derivation helpers.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto"
+      ]
+    },
+    {
+      "id": "function:backend/src/crypto/ecdh.js:generateKeyPair",
+      "type": "function",
+      "name": "generateKeyPair",
+      "filePath": "backend/src/crypto/ecdh.js",
+      "summary": "generateKeyPair is defined in backend/src/crypto/ecdh.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/crypto/ecdh.js:deriveSharedKey",
+      "type": "function",
+      "name": "deriveSharedKey",
+      "filePath": "backend/src/crypto/ecdh.js",
+      "summary": "deriveSharedKey is defined in backend/src/crypto/ecdh.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/crypto/hash.js",
+      "type": "file",
+      "name": "hash.js",
+      "filePath": "backend/src/crypto/hash.js",
+      "summary": "SHA-256 hashing helper used for image integrity and shared-key previews.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto"
+      ]
+    },
+    {
+      "id": "function:backend/src/crypto/hash.js:sha256",
+      "type": "function",
+      "name": "sha256",
+      "filePath": "backend/src/crypto/hash.js",
+      "summary": "sha256 is defined in backend/src/crypto/hash.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "crypto",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/routes/receiver.routes.js",
+      "type": "file",
+      "name": "receiver.routes.js",
+      "filePath": "backend/src/routes/receiver.routes.js",
+      "summary": "Receiver REST router for public-key discovery, starting and stopping the TCP listener, reporting transfer status, and simulating tampering.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "rest-api"
+      ]
+    },
+    {
+      "id": "file:backend/src/routes/sender.routes.js",
+      "type": "file",
+      "name": "sender.routes.js",
+      "filePath": "backend/src/routes/sender.routes.js",
+      "summary": "Sender REST router that validates PNG upload requests, fetches the receiver public key, encrypts messages, embeds ciphertext into PNG LSBs, generates visualizations, and sends framed TCP chunks.",
+      "language": "javascript",
+      "complexity": "complex",
+      "tags": [
+        "backend",
+        "rest-api"
+      ]
+    },
+    {
+      "id": "function:backend/src/routes/sender.routes.js:receiverApiUrl",
+      "type": "function",
+      "name": "receiverApiUrl",
+      "filePath": "backend/src/routes/sender.routes.js",
+      "summary": "receiverApiUrl is defined in backend/src/routes/sender.routes.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "rest-api",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/routes/sender.routes.js:fetchReceiverPublicKey",
+      "type": "function",
+      "name": "fetchReceiverPublicKey",
+      "filePath": "backend/src/routes/sender.routes.js",
+      "summary": "fetchReceiverPublicKey is defined in backend/src/routes/sender.routes.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "rest-api",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/server.js",
+      "type": "file",
+      "name": "server.js",
+      "filePath": "backend/src/server.js",
+      "summary": "Express and Socket.IO application entry point that mounts sender/receiver APIs, serves received outputs, and shares the Socket.IO server with the TCP receiver.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "file:backend/src/stego/capacity.js",
+      "type": "file",
+      "name": "capacity.js",
+      "filePath": "backend/src/stego/capacity.js",
+      "summary": "PNG capacity analyzer that computes RGB LSB payload capacity and classifies embedding usage risk.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/capacity.js:riskLevelForUsage",
+      "type": "function",
+      "name": "riskLevelForUsage",
+      "filePath": "backend/src/stego/capacity.js",
+      "summary": "riskLevelForUsage is defined in backend/src/stego/capacity.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/capacity.js:analyzeCapacity",
+      "type": "function",
+      "name": "analyzeCapacity",
+      "filePath": "backend/src/stego/capacity.js",
+      "summary": "analyzeCapacity is defined in backend/src/stego/capacity.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/stego/lsb.js",
+      "type": "file",
+      "name": "lsb.js",
+      "filePath": "backend/src/stego/lsb.js",
+      "summary": "PNG least-significant-bit steganography engine that embeds ciphertext into RGB channels, samples changed bits, and extracts payloads.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "backend",
+        "steganography"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/lsb.js:payloadWithLengthPrefix",
+      "type": "function",
+      "name": "payloadWithLengthPrefix",
+      "filePath": "backend/src/stego/lsb.js",
+      "summary": "payloadWithLengthPrefix is defined in backend/src/stego/lsb.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/lsb.js:readBit",
+      "type": "function",
+      "name": "readBit",
+      "filePath": "backend/src/stego/lsb.js",
+      "summary": "readBit is defined in backend/src/stego/lsb.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/lsb.js:embedPayloadInPng",
+      "type": "function",
+      "name": "embedPayloadInPng",
+      "filePath": "backend/src/stego/lsb.js",
+      "summary": "embedPayloadInPng is defined in backend/src/stego/lsb.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/lsb.js:extractBytesFromRgb",
+      "type": "function",
+      "name": "extractBytesFromRgb",
+      "filePath": "backend/src/stego/lsb.js",
+      "summary": "extractBytesFromRgb is defined in backend/src/stego/lsb.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/lsb.js:extractPayloadFromPng",
+      "type": "function",
+      "name": "extractPayloadFromPng",
+      "filePath": "backend/src/stego/lsb.js",
+      "summary": "extractPayloadFromPng is defined in backend/src/stego/lsb.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/stego/visualization.js",
+      "type": "file",
+      "name": "visualization.js",
+      "filePath": "backend/src/stego/visualization.js",
+      "summary": "Visualization helper that writes cover, stego, and LSB heatmap PNGs for the sender dashboard.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "backend",
+        "steganography"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/visualization.js:createLsbHeatmap",
+      "type": "function",
+      "name": "createLsbHeatmap",
+      "filePath": "backend/src/stego/visualization.js",
+      "summary": "createLsbHeatmap is defined in backend/src/stego/visualization.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/stego/visualization.js:saveStegoVisualizations",
+      "type": "function",
+      "name": "saveStegoVisualizations",
+      "filePath": "backend/src/stego/visualization.js",
+      "summary": "saveStegoVisualizations is defined in backend/src/stego/visualization.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "steganography",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/store/transferStore.js",
+      "type": "file",
+      "name": "transferStore.js",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "In-memory transfer store that tracks chunks, status, metrics, completion/failure counts, and derived network analytics.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "backend",
+        "state-store"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:calculateMetrics",
+      "type": "function",
+      "name": "calculateMetrics",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "calculateMetrics is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:withMetrics",
+      "type": "function",
+      "name": "withMetrics",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "withMetrics is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:addTransfer",
+      "type": "function",
+      "name": "addTransfer",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "addTransfer is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:updateTransfer",
+      "type": "function",
+      "name": "updateTransfer",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "updateTransfer is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:appendChunkLog",
+      "type": "function",
+      "name": "appendChunkLog",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "appendChunkLog is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:getTransfer",
+      "type": "function",
+      "name": "getTransfer",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "getTransfer is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:getTransfers",
+      "type": "function",
+      "name": "getTransfers",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "getTransfers is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:removeTransfer",
+      "type": "function",
+      "name": "removeTransfer",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "removeTransfer is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:getActiveSenderCount",
+      "type": "function",
+      "name": "getActiveSenderCount",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "getActiveSenderCount is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:getCompletedTransferCount",
+      "type": "function",
+      "name": "getCompletedTransferCount",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "getCompletedTransferCount is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:getFailedTransferCount",
+      "type": "function",
+      "name": "getFailedTransferCount",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "getFailedTransferCount is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/store/transferStore.js:clearTransfers",
+      "type": "function",
+      "name": "clearTransfers",
+      "filePath": "backend/src/store/transferStore.js",
+      "summary": "clearTransfers is defined in backend/src/store/transferStore.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "state-store",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/tcp/framing.js",
+      "type": "file",
+      "name": "framing.js",
+      "filePath": "backend/src/tcp/framing.js",
+      "summary": "Binary framing protocol implementation for transfer metadata, total image length, and numbered chunk frames with a buffered stream parser.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "backend",
+        "tcp"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/framing.js:uint32Buffer",
+      "type": "function",
+      "name": "uint32Buffer",
+      "filePath": "backend/src/tcp/framing.js",
+      "summary": "uint32Buffer is defined in backend/src/tcp/framing.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/framing.js:encodeTransferHeader",
+      "type": "function",
+      "name": "encodeTransferHeader",
+      "filePath": "backend/src/tcp/framing.js",
+      "summary": "encodeTransferHeader is defined in backend/src/tcp/framing.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/framing.js:encodeChunkFrame",
+      "type": "function",
+      "name": "encodeChunkFrame",
+      "filePath": "backend/src/tcp/framing.js",
+      "summary": "encodeChunkFrame is defined in backend/src/tcp/framing.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/framing.js:TransferFrameParser",
+      "type": "function",
+      "name": "TransferFrameParser",
+      "filePath": "backend/src/tcp/framing.js",
+      "summary": "TransferFrameParser is defined in backend/src/tcp/framing.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/tcp/tcpReceiver.js",
+      "type": "file",
+      "name": "tcpReceiver.js",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "Stateful TCP receiver that parses framed image transfers, verifies SHA-256 hashes, extracts/decrypts payloads, stores transfer state, and emits Socket.IO progress events.",
+      "language": "javascript",
+      "complexity": "complex",
+      "tags": [
+        "backend",
+        "tcp"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:setSocketServer",
+      "type": "function",
+      "name": "setSocketServer",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "setSocketServer is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:normalizeIp",
+      "type": "function",
+      "name": "normalizeIp",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "normalizeIp is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:getReceiverPublicKey",
+      "type": "function",
+      "name": "getReceiverPublicKey",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "getReceiverPublicKey is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:simulateTamper",
+      "type": "function",
+      "name": "simulateTamper",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "simulateTamper is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:handleConnection",
+      "type": "function",
+      "name": "handleConnection",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "handleConnection is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:startReceiver",
+      "type": "function",
+      "name": "startReceiver",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "startReceiver is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:stopReceiver",
+      "type": "function",
+      "name": "stopReceiver",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "stopReceiver is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpReceiver.js:getReceiverStatus",
+      "type": "function",
+      "name": "getReceiverStatus",
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "summary": "getReceiverStatus is defined in backend/src/tcp/tcpReceiver.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/tcp/tcpSender.js",
+      "type": "file",
+      "name": "tcpSender.js",
+      "filePath": "backend/src/tcp/tcpSender.js",
+      "summary": "TCP client helper that connects to a receiver, writes transfer metadata and image chunks using the framing protocol, and returns chunk logs.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "backend",
+        "tcp"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpSender.js:writeBuffer",
+      "type": "function",
+      "name": "writeBuffer",
+      "filePath": "backend/src/tcp/tcpSender.js",
+      "summary": "writeBuffer is defined in backend/src/tcp/tcpSender.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpSender.js:connect",
+      "type": "function",
+      "name": "connect",
+      "filePath": "backend/src/tcp/tcpSender.js",
+      "summary": "connect is defined in backend/src/tcp/tcpSender.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/tcp/tcpSender.js:sendRawPng",
+      "type": "function",
+      "name": "sendRawPng",
+      "filePath": "backend/src/tcp/tcpSender.js",
+      "summary": "sendRawPng is defined in backend/src/tcp/tcpSender.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "tcp",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/utils/fileUtils.js",
+      "type": "file",
+      "name": "fileUtils.js",
+      "filePath": "backend/src/utils/fileUtils.js",
+      "summary": "backend/src/utils/fileUtils.js is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/fileUtils.js:isPng",
+      "type": "function",
+      "name": "isPng",
+      "filePath": "backend/src/utils/fileUtils.js",
+      "summary": "isPng is defined in backend/src/utils/fileUtils.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/fileUtils.js:safeFileName",
+      "type": "function",
+      "name": "safeFileName",
+      "filePath": "backend/src/utils/fileUtils.js",
+      "summary": "safeFileName is defined in backend/src/utils/fileUtils.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/fileUtils.js:ensureDirectory",
+      "type": "function",
+      "name": "ensureDirectory",
+      "filePath": "backend/src/utils/fileUtils.js",
+      "summary": "ensureDirectory is defined in backend/src/utils/fileUtils.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/fileUtils.js:saveOutputPng",
+      "type": "function",
+      "name": "saveOutputPng",
+      "filePath": "backend/src/utils/fileUtils.js",
+      "summary": "saveOutputPng is defined in backend/src/utils/fileUtils.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/utils/id.js",
+      "type": "file",
+      "name": "id.js",
+      "filePath": "backend/src/utils/id.js",
+      "summary": "backend/src/utils/id.js is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/id.js:createTransferId",
+      "type": "function",
+      "name": "createTransferId",
+      "filePath": "backend/src/utils/id.js",
+      "summary": "createTransferId is defined in backend/src/utils/id.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/src/utils/tamper.js",
+      "type": "file",
+      "name": "tamper.js",
+      "filePath": "backend/src/utils/tamper.js",
+      "summary": "backend/src/utils/tamper.js is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/tamper.js:rgbDataIndex",
+      "type": "function",
+      "name": "rgbDataIndex",
+      "filePath": "backend/src/utils/tamper.js",
+      "summary": "rgbDataIndex is defined in backend/src/utils/tamper.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:backend/src/utils/tamper.js:tamperPngRgbLsbs",
+      "type": "function",
+      "name": "tamperPngRgbLsbs",
+      "filePath": "backend/src/utils/tamper.js",
+      "summary": "tamperPngRgbLsbs is defined in backend/src/utils/tamper.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "backend",
+        "function"
+      ]
+    },
+    {
+      "id": "file:backend/uploads/.gitkeep",
+      "type": "file",
+      "name": ".gitkeep",
+      "filePath": "backend/uploads/.gitkeep",
+      "summary": "backend/uploads/.gitkeep is a unknown source file in the secure TCP stego transfer application.",
+      "language": "unknown",
+      "complexity": "simple",
+      "tags": [
+        "backend"
+      ]
+    },
+    {
+      "id": "file:frontend/index.html",
+      "type": "file",
+      "name": "index.html",
+      "filePath": "frontend/index.html",
+      "summary": "frontend/index.html provides frontend markup or styling for the React dashboard.",
+      "language": "html",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "ui"
+      ]
+    },
+    {
+      "id": "config:frontend/package.json",
+      "type": "config",
+      "name": "package.json",
+      "filePath": "frontend/package.json",
+      "summary": "frontend/package.json configures dependencies or tooling for the secure TCP stego transfer project.",
+      "language": "json",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "config"
+      ]
+    },
+    {
+      "id": "file:frontend/src/App.jsx",
+      "type": "file",
+      "name": "App.jsx",
+      "filePath": "frontend/src/App.jsx",
+      "summary": "React shell that switches between sender and receiver dashboards, checks API health, and manages Socket.IO connection status.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "function:frontend/src/App.jsx:App",
+      "type": "function",
+      "name": "App",
+      "filePath": "frontend/src/App.jsx",
+      "summary": "App is defined in frontend/src/App.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/App.jsx:getInitialPage",
+      "type": "function",
+      "name": "getInitialPage",
+      "filePath": "frontend/src/App.jsx",
+      "summary": "getInitialPage is defined in frontend/src/App.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/CapacityAnalysisCard.jsx",
+      "type": "file",
+      "name": "CapacityAnalysisCard.jsx",
+      "filePath": "frontend/src/components/CapacityAnalysisCard.jsx",
+      "summary": "frontend/src/components/CapacityAnalysisCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/CapacityAnalysisCard.jsx:CapacityAnalysisCard",
+      "type": "function",
+      "name": "CapacityAnalysisCard",
+      "filePath": "frontend/src/components/CapacityAnalysisCard.jsx",
+      "summary": "CapacityAnalysisCard is defined in frontend/src/components/CapacityAnalysisCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:backend/src/crypto/aes.js",
+      "target": "function:backend/src/crypto/aes.js:validateKey",
+      "type": "contains",
+      "description": "backend/src/crypto/aes.js defines validateKey.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/crypto/aes.js",
+      "target": "function:backend/src/crypto/aes.js:encryptAesGcm",
+      "type": "contains",
+      "description": "backend/src/crypto/aes.js defines encryptAesGcm.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/crypto/aes.js",
+      "target": "function:backend/src/crypto/aes.js:decryptAesGcm",
+      "type": "contains",
+      "description": "backend/src/crypto/aes.js defines decryptAesGcm.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/crypto/ecdh.js",
+      "target": "function:backend/src/crypto/ecdh.js:generateKeyPair",
+      "type": "contains",
+      "description": "backend/src/crypto/ecdh.js defines generateKeyPair.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/crypto/ecdh.js",
+      "target": "function:backend/src/crypto/ecdh.js:deriveSharedKey",
+      "type": "contains",
+      "description": "backend/src/crypto/ecdh.js defines deriveSharedKey.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/crypto/hash.js",
+      "target": "function:backend/src/crypto/hash.js:sha256",
+      "type": "contains",
+      "description": "backend/src/crypto/hash.js defines sha256.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/receiver.routes.js",
+      "target": "file:backend/src/tcp/tcpReceiver.js",
+      "type": "imports",
+      "description": "backend/src/routes/receiver.routes.js imports backend/src/tcp/tcpReceiver.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "function:backend/src/routes/sender.routes.js:receiverApiUrl",
+      "type": "contains",
+      "description": "backend/src/routes/sender.routes.js defines receiverApiUrl.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "function:backend/src/routes/sender.routes.js:fetchReceiverPublicKey",
+      "type": "contains",
+      "description": "backend/src/routes/sender.routes.js defines fetchReceiverPublicKey.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/crypto/aes.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/crypto/aes.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/crypto/ecdh.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/crypto/ecdh.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/crypto/hash.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/crypto/hash.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/stego/capacity.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/stego/capacity.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/stego/lsb.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/stego/lsb.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/stego/visualization.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/stego/visualization.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/tcp/tcpSender.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/tcp/tcpSender.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/utils/fileUtils.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/utils/fileUtils.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/utils/id.js",
+      "type": "imports",
+      "description": "backend/src/routes/sender.routes.js imports backend/src/utils/id.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/server.js",
+      "target": "file:backend/src/routes/receiver.routes.js",
+      "type": "imports",
+      "description": "backend/src/server.js imports backend/src/routes/receiver.routes.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/server.js",
+      "target": "file:backend/src/routes/sender.routes.js",
+      "type": "imports",
+      "description": "backend/src/server.js imports backend/src/routes/sender.routes.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/server.js",
+      "target": "file:backend/src/tcp/tcpReceiver.js",
+      "type": "imports",
+      "description": "backend/src/server.js imports backend/src/tcp/tcpReceiver.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/capacity.js",
+      "target": "function:backend/src/stego/capacity.js:riskLevelForUsage",
+      "type": "contains",
+      "description": "backend/src/stego/capacity.js defines riskLevelForUsage.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/capacity.js",
+      "target": "function:backend/src/stego/capacity.js:analyzeCapacity",
+      "type": "contains",
+      "description": "backend/src/stego/capacity.js defines analyzeCapacity.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/lsb.js",
+      "target": "function:backend/src/stego/lsb.js:payloadWithLengthPrefix",
+      "type": "contains",
+      "description": "backend/src/stego/lsb.js defines payloadWithLengthPrefix.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/lsb.js",
+      "target": "function:backend/src/stego/lsb.js:readBit",
+      "type": "contains",
+      "description": "backend/src/stego/lsb.js defines readBit.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/lsb.js",
+      "target": "function:backend/src/stego/lsb.js:embedPayloadInPng",
+      "type": "contains",
+      "description": "backend/src/stego/lsb.js defines embedPayloadInPng.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/lsb.js",
+      "target": "function:backend/src/stego/lsb.js:extractBytesFromRgb",
+      "type": "contains",
+      "description": "backend/src/stego/lsb.js defines extractBytesFromRgb.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/lsb.js",
+      "target": "function:backend/src/stego/lsb.js:extractPayloadFromPng",
+      "type": "contains",
+      "description": "backend/src/stego/lsb.js defines extractPayloadFromPng.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/visualization.js",
+      "target": "function:backend/src/stego/visualization.js:createLsbHeatmap",
+      "type": "contains",
+      "description": "backend/src/stego/visualization.js defines createLsbHeatmap.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/visualization.js",
+      "target": "function:backend/src/stego/visualization.js:saveStegoVisualizations",
+      "type": "contains",
+      "description": "backend/src/stego/visualization.js defines saveStegoVisualizations.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/stego/visualization.js",
+      "target": "file:backend/src/utils/fileUtils.js",
+      "type": "imports",
+      "description": "backend/src/stego/visualization.js imports backend/src/utils/fileUtils.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:calculateMetrics",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines calculateMetrics.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:withMetrics",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines withMetrics.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:addTransfer",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines addTransfer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:updateTransfer",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines updateTransfer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:appendChunkLog",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines appendChunkLog.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:getTransfer",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines getTransfer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:getTransfers",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines getTransfers.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:removeTransfer",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines removeTransfer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:getActiveSenderCount",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines getActiveSenderCount.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:getCompletedTransferCount",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines getCompletedTransferCount.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:getFailedTransferCount",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines getFailedTransferCount.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/store/transferStore.js",
+      "target": "function:backend/src/store/transferStore.js:clearTransfers",
+      "type": "contains",
+      "description": "backend/src/store/transferStore.js defines clearTransfers.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/framing.js",
+      "target": "function:backend/src/tcp/framing.js:uint32Buffer",
+      "type": "contains",
+      "description": "backend/src/tcp/framing.js defines uint32Buffer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/framing.js",
+      "target": "function:backend/src/tcp/framing.js:encodeTransferHeader",
+      "type": "contains",
+      "description": "backend/src/tcp/framing.js defines encodeTransferHeader.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/framing.js",
+      "target": "function:backend/src/tcp/framing.js:encodeChunkFrame",
+      "type": "contains",
+      "description": "backend/src/tcp/framing.js defines encodeChunkFrame.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/framing.js",
+      "target": "function:backend/src/tcp/framing.js:TransferFrameParser",
+      "type": "contains",
+      "description": "backend/src/tcp/framing.js defines TransferFrameParser.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:setSocketServer",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines setSocketServer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:normalizeIp",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines normalizeIp.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:getReceiverPublicKey",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines getReceiverPublicKey.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:simulateTamper",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines simulateTamper.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:handleConnection",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines handleConnection.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:startReceiver",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines startReceiver.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:stopReceiver",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines stopReceiver.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "function:backend/src/tcp/tcpReceiver.js:getReceiverStatus",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpReceiver.js defines getReceiverStatus.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/crypto/aes.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/crypto/aes.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/crypto/ecdh.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/crypto/ecdh.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/crypto/hash.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/crypto/hash.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/stego/lsb.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/stego/lsb.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/store/transferStore.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/store/transferStore.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/utils/fileUtils.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/utils/fileUtils.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/utils/tamper.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/utils/tamper.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/tcp/framing.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpReceiver.js imports backend/src/tcp/framing.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpSender.js",
+      "target": "function:backend/src/tcp/tcpSender.js:writeBuffer",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpSender.js defines writeBuffer.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpSender.js",
+      "target": "function:backend/src/tcp/tcpSender.js:connect",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpSender.js defines connect.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpSender.js",
+      "target": "function:backend/src/tcp/tcpSender.js:sendRawPng",
+      "type": "contains",
+      "description": "backend/src/tcp/tcpSender.js defines sendRawPng.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpSender.js",
+      "target": "file:backend/src/crypto/hash.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpSender.js imports backend/src/crypto/hash.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpSender.js",
+      "target": "file:backend/src/tcp/framing.js",
+      "type": "imports",
+      "description": "backend/src/tcp/tcpSender.js imports backend/src/tcp/framing.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/fileUtils.js",
+      "target": "function:backend/src/utils/fileUtils.js:isPng",
+      "type": "contains",
+      "description": "backend/src/utils/fileUtils.js defines isPng.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/fileUtils.js",
+      "target": "function:backend/src/utils/fileUtils.js:safeFileName",
+      "type": "contains",
+      "description": "backend/src/utils/fileUtils.js defines safeFileName.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/fileUtils.js",
+      "target": "function:backend/src/utils/fileUtils.js:ensureDirectory",
+      "type": "contains",
+      "description": "backend/src/utils/fileUtils.js defines ensureDirectory.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/fileUtils.js",
+      "target": "function:backend/src/utils/fileUtils.js:saveOutputPng",
+      "type": "contains",
+      "description": "backend/src/utils/fileUtils.js defines saveOutputPng.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/id.js",
+      "target": "function:backend/src/utils/id.js:createTransferId",
+      "type": "contains",
+      "description": "backend/src/utils/id.js defines createTransferId.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/tamper.js",
+      "target": "function:backend/src/utils/tamper.js:rgbDataIndex",
+      "type": "contains",
+      "description": "backend/src/utils/tamper.js defines rgbDataIndex.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/utils/tamper.js",
+      "target": "function:backend/src/utils/tamper.js:tamperPngRgbLsbs",
+      "type": "contains",
+      "description": "backend/src/utils/tamper.js defines tamperPngRgbLsbs.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/App.jsx",
+      "target": "function:frontend/src/App.jsx:App",
+      "type": "contains",
+      "description": "frontend/src/App.jsx defines App.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/App.jsx",
+      "target": "function:frontend/src/App.jsx:getInitialPage",
+      "type": "contains",
+      "description": "frontend/src/App.jsx defines getInitialPage.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/CapacityAnalysisCard.jsx",
+      "target": "function:frontend/src/components/CapacityAnalysisCard.jsx:CapacityAnalysisCard",
+      "type": "contains",
+      "description": "frontend/src/components/CapacityAnalysisCard.jsx defines CapacityAnalysisCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/server.js",
+      "target": "file:backend/src/routes/sender.routes.js",
+      "type": "routes",
+      "description": "Express mounts sender API routes.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/server.js",
+      "target": "file:backend/src/routes/receiver.routes.js",
+      "type": "routes",
+      "description": "Express mounts receiver API routes.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/server.js",
+      "target": "file:backend/src/tcp/tcpReceiver.js",
+      "type": "configures",
+      "description": "Server injects Socket.IO into the TCP receiver.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/crypto/aes.js",
+      "type": "calls",
+      "description": "Sender route encrypts plaintext with AES-GCM.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/crypto/ecdh.js",
+      "type": "calls",
+      "description": "Sender route derives the shared ECDH key.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/stego/capacity.js",
+      "type": "calls",
+      "description": "Sender route checks PNG capacity before embedding.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/stego/lsb.js",
+      "type": "calls",
+      "description": "Sender route embeds and verifies ciphertext in PNG LSBs.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/stego/visualization.js",
+      "type": "calls",
+      "description": "Sender route creates cover, stego, and heatmap visualization assets.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/sender.routes.js",
+      "target": "file:backend/src/tcp/tcpSender.js",
+      "type": "calls",
+      "description": "Sender route hands the final PNG to the TCP sender.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/routes/receiver.routes.js",
+      "target": "file:backend/src/tcp/tcpReceiver.js",
+      "type": "calls",
+      "description": "Receiver routes control and query the TCP receiver.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpSender.js",
+      "target": "file:backend/src/tcp/framing.js",
+      "type": "calls",
+      "description": "TCP sender encodes transfer headers and chunk frames.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/tcp/framing.js",
+      "type": "calls",
+      "description": "TCP receiver parses the incoming framed byte stream.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/stego/lsb.js",
+      "type": "calls",
+      "description": "TCP receiver extracts ciphertext from stego PNGs.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/crypto/aes.js",
+      "type": "calls",
+      "description": "TCP receiver decrypts and authenticates recovered ciphertext.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/crypto/ecdh.js",
+      "type": "calls",
+      "description": "TCP receiver derives the same ECDH shared key.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/store/transferStore.js",
+      "type": "writes_to",
+      "description": "TCP receiver records transfer state and metrics.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/utils/fileUtils.js",
+      "type": "calls",
+      "description": "TCP receiver validates and saves received PNGs.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:backend/src/tcp/tcpReceiver.js",
+      "target": "file:backend/src/utils/tamper.js",
+      "type": "calls",
+      "description": "TCP receiver runs tamper simulation against completed transfers.",
+      "weight": 0.7,
+      "direction": "forward"
+    }
+  ],
+  "batchFiles": [
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": ".understand-anything/config.json",
+      "language": "json",
+      "sizeLines": 1,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/outputs/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/package.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "backend/src/crypto/aes.js",
+      "language": "javascript",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/crypto/ecdh.js",
+      "language": "javascript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/crypto/hash.js",
+      "language": "javascript",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/routes/receiver.routes.js",
+      "language": "javascript",
+      "sizeLines": 57,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/routes/sender.routes.js",
+      "language": "javascript",
+      "sizeLines": 294,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/server.js",
+      "language": "javascript",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/stego/capacity.js",
+      "language": "javascript",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/stego/lsb.js",
+      "language": "javascript",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/stego/visualization.js",
+      "language": "javascript",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/store/transferStore.js",
+      "language": "javascript",
+      "sizeLines": 125,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/tcp/framing.js",
+      "language": "javascript",
+      "sizeLines": 150,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/tcp/tcpReceiver.js",
+      "language": "javascript",
+      "sizeLines": 390,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/tcp/tcpSender.js",
+      "language": "javascript",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/utils/fileUtils.js",
+      "language": "javascript",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/utils/id.js",
+      "language": "javascript",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/src/utils/tamper.js",
+      "language": "javascript",
+      "sizeLines": 46,
+      "fileCategory": "code"
+    },
+    {
+      "path": "backend/uploads/.gitkeep",
+      "language": "unknown",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/index.html",
+      "language": "html",
+      "sizeLines": 12,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "frontend/package.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "frontend/src/App.jsx",
+      "language": "javascript",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/CapacityAnalysisCard.jsx",
+      "language": "javascript",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    }
+  ]
+}

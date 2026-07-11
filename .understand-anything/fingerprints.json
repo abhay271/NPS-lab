@@ -1,0 +1,1366 @@
+{
+  "version": "1.0.0",
+  "gitCommitHash": "397298d947caa9f792d451bc988bf0038a65f9c6",
+  "generatedAt": "2026-06-24T16:46:46.463Z",
+  "files": {
+    ".understand-anything/.understandignore": {
+      "filePath": ".understand-anything/.understandignore",
+      "contentHash": "70fdfc9ee6abe1c46e6db0e5332d4597044f8e9200e7d1e3ad7ed2c38bbc558a",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 35,
+      "hasStructuralAnalysis": false
+    },
+    ".understand-anything/config.json": {
+      "filePath": ".understand-anything/config.json",
+      "contentHash": "4b66f98f8a815dfeb2d3a29eeb73418e07c40ed020a1498c07e908b2254f0c8c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": true
+    },
+    "backend/outputs/.gitkeep": {
+      "filePath": "backend/outputs/.gitkeep",
+      "contentHash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "backend/package.json": {
+      "filePath": "backend/package.json",
+      "contentHash": "0706e0a5fe1170f5d3c9ca55da9a3d73df52926d9c745ff4fa425c987a01dcd2",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 22,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/crypto/aes.js": {
+      "filePath": "backend/src/crypto/aes.js",
+      "contentHash": "4b1b0f2c206f0f9f8267cb8995d3f1663344e10d7f77d8d2cbc3af2e15225a01",
+      "functions": [
+        {
+          "name": "validateKey",
+          "params": [
+            "key"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "encryptAesGcm",
+          "params": [
+            "plaintext",
+            "key"
+          ],
+          "exported": false,
+          "lineCount": 18
+        },
+        {
+          "name": "decryptAesGcm",
+          "params": [
+            "ciphertext",
+            "key",
+            "nonce",
+            "authTag"
+          ],
+          "exported": false,
+          "lineCount": 6
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 42,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/crypto/ecdh.js": {
+      "filePath": "backend/src/crypto/ecdh.js",
+      "contentHash": "29f3b9a359da6dc11ac8473b3abd4cbda546bca8d83755681f23b7c94333f6ec",
+      "functions": [
+        {
+          "name": "generateKeyPair",
+          "params": [],
+          "exported": false,
+          "lineCount": 9
+        },
+        {
+          "name": "deriveSharedKey",
+          "params": [
+            "privateKeyBase64",
+            "otherPublicKeyBase64"
+          ],
+          "exported": false,
+          "lineCount": 5
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 25,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/crypto/hash.js": {
+      "filePath": "backend/src/crypto/hash.js",
+      "contentHash": "baeb4b8b496c56c5030381dbcc17c793234a89d5ace677c93af70054547334b6",
+      "functions": [
+        {
+          "name": "sha256",
+          "params": [
+            "buffer"
+          ],
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 8,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/routes/receiver.routes.js": {
+      "filePath": "backend/src/routes/receiver.routes.js",
+      "contentHash": "846420981aef957678aa24f7bebbfa650e666e3c8cfe0ba02d8cfeeab4cc34db",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 58,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/routes/sender.routes.js": {
+      "filePath": "backend/src/routes/sender.routes.js",
+      "contentHash": "360bf0d52b00ec1fa4be3783f7920549602e16eb5f2c447f50869ff09f83f334",
+      "functions": [
+        {
+          "name": "receiverApiUrl",
+          "params": [
+            "receiverHost"
+          ],
+          "exported": false,
+          "lineCount": 7
+        },
+        {
+          "name": "fetchReceiverPublicKey",
+          "params": [
+            "receiverHost"
+          ],
+          "exported": false,
+          "lineCount": 11
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 295,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/server.js": {
+      "filePath": "backend/src/server.js",
+      "contentHash": "3ec8bdf51a9e2ed57c72db4b3852c055fdd7cb3619430a37f50029e0724a40c4",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 52,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/stego/capacity.js": {
+      "filePath": "backend/src/stego/capacity.js",
+      "contentHash": "a679661545aae5593d9f258f593644078b63a01ba47b22e5db3c7c249639fd8a",
+      "functions": [
+        {
+          "name": "riskLevelForUsage",
+          "params": [
+            "usagePercent"
+          ],
+          "exported": false,
+          "lineCount": 9
+        },
+        {
+          "name": "analyzeCapacity",
+          "params": [
+            "inputPngBuffer",
+            "ciphertextLength"
+          ],
+          "exported": false,
+          "lineCount": 30
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 48,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/stego/lsb.js": {
+      "filePath": "backend/src/stego/lsb.js",
+      "contentHash": "c6437bd68612ea4341a2ca210e3424fa6779b66383f285f0c69b60f96d650964",
+      "functions": [
+        {
+          "name": "payloadWithLengthPrefix",
+          "params": [
+            "payloadBuffer"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "readBit",
+          "params": [
+            "buffer",
+            "bitIndex"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "embedPayloadInPng",
+          "params": [
+            "inputPngBuffer",
+            "payloadBuffer"
+          ],
+          "exported": false,
+          "lineCount": 66
+        },
+        {
+          "name": "extractBytesFromRgb",
+          "params": [
+            "png",
+            "byteLength"
+          ],
+          "exported": false,
+          "lineCount": 25
+        },
+        {
+          "name": "extractPayloadFromPng",
+          "params": [
+            "stegoPngBuffer"
+          ],
+          "exported": false,
+          "lineCount": 25
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 142,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/stego/visualization.js": {
+      "filePath": "backend/src/stego/visualization.js",
+      "contentHash": "ca9d1cf5d1aa491164fd22fd63e3a656a941654a7af650a67f0600fe32391393",
+      "functions": [
+        {
+          "name": "createLsbHeatmap",
+          "params": [
+            "coverPngBuffer",
+            "changedPixelMask"
+          ],
+          "exported": false,
+          "lineCount": 37
+        },
+        {
+          "name": "saveStegoVisualizations",
+          "params": [],
+          "exported": false,
+          "lineCount": 35
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 90,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/store/transferStore.js": {
+      "filePath": "backend/src/store/transferStore.js",
+      "contentHash": "e429fe0494cbf25c66cc7b82187ff8d7fedc9d31ea84240cd551e5a26387f57b",
+      "functions": [
+        {
+          "name": "calculateMetrics",
+          "params": [
+            "transfer"
+          ],
+          "exported": false,
+          "lineCount": 26
+        },
+        {
+          "name": "withMetrics",
+          "params": [
+            "transfer"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "addTransfer",
+          "params": [
+            "transfer"
+          ],
+          "exported": false,
+          "lineCount": 26
+        },
+        {
+          "name": "updateTransfer",
+          "params": [
+            "transferId",
+            "updates"
+          ],
+          "exported": false,
+          "lineCount": 9
+        },
+        {
+          "name": "appendChunkLog",
+          "params": [
+            "transferId",
+            "chunkLog"
+          ],
+          "exported": false,
+          "lineCount": 9
+        },
+        {
+          "name": "getTransfer",
+          "params": [
+            "transferId"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "getTransfers",
+          "params": [],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "removeTransfer",
+          "params": [
+            "transferId"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "getActiveSenderCount",
+          "params": [],
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "getCompletedTransferCount",
+          "params": [],
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "getFailedTransferCount",
+          "params": [],
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "clearTransfers",
+          "params": [],
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 126,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/tcp/framing.js": {
+      "filePath": "backend/src/tcp/framing.js",
+      "contentHash": "e07f42e065f2b1cad88e435d37bcbeae1b46641a721ecfb59886394c6d4cce39",
+      "functions": [
+        {
+          "name": "uint32Buffer",
+          "params": [
+            "value"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "encodeTransferHeader",
+          "params": [
+            "metadata",
+            "imageLength"
+          ],
+          "exported": false,
+          "lineCount": 8
+        },
+        {
+          "name": "encodeChunkFrame",
+          "params": [
+            "chunkNo",
+            "chunk"
+          ],
+          "exported": false,
+          "lineCount": 7
+        }
+      ],
+      "classes": [
+        {
+          "name": "TransferFrameParser",
+          "methods": [
+            "constructor",
+            "push",
+            "finish",
+            "take",
+            "parse"
+          ],
+          "properties": [],
+          "exported": false,
+          "lineCount": 117
+        }
+      ],
+      "imports": [],
+      "exports": [],
+      "totalLines": 151,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/tcp/tcpReceiver.js": {
+      "filePath": "backend/src/tcp/tcpReceiver.js",
+      "contentHash": "5cef3dc5a28ad86aacb98fdcb2d882f9f77d2c2bb790714afd5e0654be60ee30",
+      "functions": [
+        {
+          "name": "setSocketServer",
+          "params": [
+            "socketServer"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "normalizeIp",
+          "params": [
+            "address"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "getReceiverPublicKey",
+          "params": [],
+          "exported": false,
+          "lineCount": 6
+        },
+        {
+          "name": "simulateTamper",
+          "params": [
+            "transferId"
+          ],
+          "exported": false,
+          "lineCount": 53
+        },
+        {
+          "name": "handleConnection",
+          "params": [
+            "socket"
+          ],
+          "exported": false,
+          "lineCount": 219
+        },
+        {
+          "name": "startReceiver",
+          "params": [
+            "port"
+          ],
+          "exported": false,
+          "lineCount": 26
+        },
+        {
+          "name": "stopReceiver",
+          "params": [],
+          "exported": false,
+          "lineCount": 22
+        },
+        {
+          "name": "getReceiverStatus",
+          "params": [],
+          "exported": false,
+          "lineCount": 11
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 391,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/tcp/tcpSender.js": {
+      "filePath": "backend/src/tcp/tcpSender.js",
+      "contentHash": "c8dd1bc3c7a0a89a63720e57afa23f1300cff918f9782f0ee5d94f9fa322bcb6",
+      "functions": [
+        {
+          "name": "writeBuffer",
+          "params": [
+            "socket",
+            "buffer"
+          ],
+          "exported": false,
+          "lineCount": 14
+        },
+        {
+          "name": "connect",
+          "params": [
+            "socket",
+            "receiverPort",
+            "receiverHost"
+          ],
+          "exported": false,
+          "lineCount": 16
+        },
+        {
+          "name": "sendRawPng",
+          "params": [],
+          "exported": false,
+          "lineCount": 50
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 90,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/utils/fileUtils.js": {
+      "filePath": "backend/src/utils/fileUtils.js",
+      "contentHash": "3652f7a325afa1f24bb49d185ac0664c3b56557834c3c68748b43dc9d4825195",
+      "functions": [
+        {
+          "name": "isPng",
+          "params": [
+            "buffer"
+          ],
+          "exported": false,
+          "lineCount": 7
+        },
+        {
+          "name": "safeFileName",
+          "params": [
+            "fileName"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "ensureDirectory",
+          "params": [
+            "directoryPath"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "saveOutputPng",
+          "params": [
+            "outputDirectory",
+            "transferId",
+            "fileName",
+            "buffer"
+          ],
+          "exported": false,
+          "lineCount": 7
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 40,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/utils/id.js": {
+      "filePath": "backend/src/utils/id.js",
+      "contentHash": "4435cd089367ce74c97b8aeebe6b402b1bc51ae872bc419ade1da6814186cb60",
+      "functions": [
+        {
+          "name": "createTransferId",
+          "params": [],
+          "exported": false,
+          "lineCount": 3
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 8,
+      "hasStructuralAnalysis": true
+    },
+    "backend/src/utils/tamper.js": {
+      "filePath": "backend/src/utils/tamper.js",
+      "contentHash": "77f64c147da20a6ebf28b93e5e1bdc6d24b0fd66f55f4dcbb2264343588d3a98",
+      "functions": [
+        {
+          "name": "rgbDataIndex",
+          "params": [
+            "bitIndex"
+          ],
+          "exported": false,
+          "lineCount": 5
+        },
+        {
+          "name": "tamperPngRgbLsbs",
+          "params": [
+            "inputPngBuffer"
+          ],
+          "exported": false,
+          "lineCount": 34
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 47,
+      "hasStructuralAnalysis": true
+    },
+    "backend/uploads/.gitkeep": {
+      "filePath": "backend/uploads/.gitkeep",
+      "contentHash": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 2,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/index.html": {
+      "filePath": "frontend/index.html",
+      "contentHash": "a4646096d6f44a4fbd39ccf780f9bccf1464758156356236effbe171b936e443",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 13,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/package.json": {
+      "filePath": "frontend/package.json",
+      "contentHash": "5d72040078ff786752e5080f0317fe6fc249f4f447fb41c3550bcd0c7fca451c",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 22,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/App.jsx": {
+      "filePath": "frontend/src/App.jsx",
+      "contentHash": "b29d7335c69b0494580e53f7bfe95e3ed4601a86fd8d9c5739433b52432583b9",
+      "functions": [
+        {
+          "name": "getInitialPage",
+          "params": [],
+          "exported": false,
+          "lineCount": 4
+        },
+        {
+          "name": "App",
+          "params": [],
+          "exported": true,
+          "lineCount": 73
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useState"
+          ]
+        },
+        {
+          "source": "./pages/ReceiverDashboard.jsx",
+          "specifiers": [
+            "ReceiverDashboard"
+          ]
+        },
+        {
+          "source": "./pages/SenderDashboard.jsx",
+          "specifiers": [
+            "SenderDashboard"
+          ]
+        },
+        {
+          "source": "./services/api.js",
+          "specifiers": [
+            "getHealth"
+          ]
+        },
+        {
+          "source": "./services/socket.js",
+          "specifiers": [
+            "socket"
+          ]
+        }
+      ],
+      "exports": [
+        "App"
+      ],
+      "totalLines": 91,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/CapacityAnalysisCard.jsx": {
+      "filePath": "frontend/src/components/CapacityAnalysisCard.jsx",
+      "contentHash": "7def79f1880a18fa355f50da42cbbb9440b49210d0896a5850de68a8f85188e8",
+      "functions": [
+        {
+          "name": "CapacityAnalysisCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 61
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../utils/format.js",
+          "specifiers": [
+            "formatBytes"
+          ]
+        }
+      ],
+      "exports": [
+        "CapacityAnalysisCard"
+      ],
+      "totalLines": 64,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/ChangedBitTable.jsx": {
+      "filePath": "frontend/src/components/ChangedBitTable.jsx",
+      "contentHash": "ea98a1e79478db57b58b19173d9e36c4cc13f37e3a166dcdf12c86aed3d9f8b3",
+      "functions": [
+        {
+          "name": "ChangedBitTable",
+          "params": [],
+          "exported": true,
+          "lineCount": 63
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "ChangedBitTable"
+      ],
+      "totalLines": 64,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/ChunkLogTable.jsx": {
+      "filePath": "frontend/src/components/ChunkLogTable.jsx",
+      "contentHash": "742736adf4491b36ff37a991683b114b9852a56213411e47ce4820e82752ee86",
+      "functions": [
+        {
+          "name": "ChunkLogTable",
+          "params": [],
+          "exported": true,
+          "lineCount": 34
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../utils/format.js",
+          "specifiers": [
+            "formatBytes",
+            "formatTimestamp"
+          ]
+        }
+      ],
+      "exports": [
+        "ChunkLogTable"
+      ],
+      "totalLines": 37,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/EncryptedMessageCard.jsx": {
+      "filePath": "frontend/src/components/EncryptedMessageCard.jsx",
+      "contentHash": "55ca4baf549486d6e901511bf18846cbf01e7d1bffc4153bf1f513cb18ee6f06",
+      "functions": [
+        {
+          "name": "EncryptedMessageCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 64
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "EncryptedMessageCard"
+      ],
+      "totalLines": 65,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/HashVerificationCard.jsx": {
+      "filePath": "frontend/src/components/HashVerificationCard.jsx",
+      "contentHash": "2d0d8b306f728e367b332fcec21dac59640bf5d113759f73a39916c5e1a20c70",
+      "functions": [
+        {
+          "name": "HashVerificationCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 49
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "HashVerificationCard"
+      ],
+      "totalLines": 50,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/MultiClientTable.jsx": {
+      "filePath": "frontend/src/components/MultiClientTable.jsx",
+      "contentHash": "9429e0ccb0218c23f079fd0686f3898eee8533e49b4de95f46032e0c8ad884c2",
+      "functions": [
+        {
+          "name": "MultiClientTable",
+          "params": [],
+          "exported": true,
+          "lineCount": 100
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../utils/format.js",
+          "specifiers": [
+            "formatBytes",
+            "formatTimestamp"
+          ]
+        }
+      ],
+      "exports": [
+        "MultiClientTable"
+      ],
+      "totalLines": 102,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/NetworkAnalyticsCard.jsx": {
+      "filePath": "frontend/src/components/NetworkAnalyticsCard.jsx",
+      "contentHash": "3a7f7e39350ad29365f156da59a68855cc804025c5130ac14479e7af029a3067",
+      "functions": [
+        {
+          "name": "formatNumber",
+          "params": [
+            "value"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "NetworkAnalyticsCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 76
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "../utils/format.js",
+          "specifiers": [
+            "formatBytes"
+          ]
+        }
+      ],
+      "exports": [
+        "NetworkAnalyticsCard"
+      ],
+      "totalLines": 83,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/ReceivedImageCard.jsx": {
+      "filePath": "frontend/src/components/ReceivedImageCard.jsx",
+      "contentHash": "fa363fa62987f69eb7cf48921e7d0787bf90f9970406b3bfe0f7d3da3df94619",
+      "functions": [
+        {
+          "name": "ReceivedImageCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 26
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "ReceivedImageCard"
+      ],
+      "totalLines": 27,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/SenderHashCard.jsx": {
+      "filePath": "frontend/src/components/SenderHashCard.jsx",
+      "contentHash": "7c718c71cf90118c3d12f1458fa4e3835e5d19a2490e1c3c2f8186f354e80c6b",
+      "functions": [
+        {
+          "name": "SenderHashCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 25
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "SenderHashCard"
+      ],
+      "totalLines": 26,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/StegoVisualizationCard.jsx": {
+      "filePath": "frontend/src/components/StegoVisualizationCard.jsx",
+      "contentHash": "ae37f806d9fde33c2af0f58a22f3abad881e8726af2609b9a939639b81e7de22",
+      "functions": [
+        {
+          "name": "percent",
+          "params": [
+            "value"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "StegoVisualizationCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 124
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useState"
+          ]
+        }
+      ],
+      "exports": [
+        "StegoVisualizationCard"
+      ],
+      "totalLines": 131,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/components/TamperDetectionCard.jsx": {
+      "filePath": "frontend/src/components/TamperDetectionCard.jsx",
+      "contentHash": "e25f94975ed0b7a63640bfa5b80856d473bbed6976f74e6f4b5a49075ef54692",
+      "functions": [
+        {
+          "name": "TamperDetectionCard",
+          "params": [],
+          "exported": true,
+          "lineCount": 81
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "TamperDetectionCard"
+      ],
+      "totalLines": 82,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/main.jsx": {
+      "filePath": "frontend/src/main.jsx",
+      "contentHash": "da68603f6ccc72e3b8b640b6ec4ae2bf416ee1ba3fca8443a84d2b83bda46e77",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "StrictMode"
+          ]
+        },
+        {
+          "source": "react-dom/client",
+          "specifiers": [
+            "createRoot"
+          ]
+        },
+        {
+          "source": "./App.jsx",
+          "specifiers": [
+            "App"
+          ]
+        },
+        {
+          "source": "./styles.css",
+          "specifiers": []
+        }
+      ],
+      "exports": [],
+      "totalLines": 12,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/pages/ReceiverDashboard.jsx": {
+      "filePath": "frontend/src/pages/ReceiverDashboard.jsx",
+      "contentHash": "3324eeee5bcb34dc2de5cb28bb08d19a4616ea1883f77c6a4ac9d7403e9395ff",
+      "functions": [
+        {
+          "name": "errorMessage",
+          "params": [
+            "error"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "ReceiverDashboard",
+          "params": [],
+          "exported": true,
+          "lineCount": 187
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useCallback",
+            "useEffect",
+            "useState"
+          ]
+        },
+        {
+          "source": "../components/EncryptedMessageCard.jsx",
+          "specifiers": [
+            "EncryptedMessageCard"
+          ]
+        },
+        {
+          "source": "../components/HashVerificationCard.jsx",
+          "specifiers": [
+            "HashVerificationCard"
+          ]
+        },
+        {
+          "source": "../components/MultiClientTable.jsx",
+          "specifiers": [
+            "MultiClientTable"
+          ]
+        },
+        {
+          "source": "../components/NetworkAnalyticsCard.jsx",
+          "specifiers": [
+            "NetworkAnalyticsCard"
+          ]
+        },
+        {
+          "source": "../components/ReceivedImageCard.jsx",
+          "specifiers": [
+            "ReceivedImageCard"
+          ]
+        },
+        {
+          "source": "../components/TamperDetectionCard.jsx",
+          "specifiers": [
+            "TamperDetectionCard"
+          ]
+        },
+        {
+          "source": "../services/api.js",
+          "specifiers": [
+            "getReceiverStatus",
+            "simulateTamper",
+            "startReceiver",
+            "stopReceiver"
+          ]
+        },
+        {
+          "source": "../services/socket.js",
+          "specifiers": [
+            "socket"
+          ]
+        },
+        {
+          "source": "../utils/format.js",
+          "specifiers": [
+            "isValidPort"
+          ]
+        }
+      ],
+      "exports": [
+        "ReceiverDashboard"
+      ],
+      "totalLines": 209,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/pages/SenderDashboard.jsx": {
+      "filePath": "frontend/src/pages/SenderDashboard.jsx",
+      "contentHash": "95d8737a7b1fb5eb94d87d77ba777e9f6f9b02c3f1b1732724d08d8955a0b550",
+      "functions": [
+        {
+          "name": "errorMessage",
+          "params": [
+            "error"
+          ],
+          "exported": false,
+          "lineCount": 3
+        },
+        {
+          "name": "SenderDashboard",
+          "params": [],
+          "exported": true,
+          "lineCount": 194
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "react",
+          "specifiers": [
+            "useEffect",
+            "useState"
+          ]
+        },
+        {
+          "source": "../components/CapacityAnalysisCard.jsx",
+          "specifiers": [
+            "CapacityAnalysisCard"
+          ]
+        },
+        {
+          "source": "../components/ChangedBitTable.jsx",
+          "specifiers": [
+            "ChangedBitTable"
+          ]
+        },
+        {
+          "source": "../components/ChunkLogTable.jsx",
+          "specifiers": [
+            "ChunkLogTable"
+          ]
+        },
+        {
+          "source": "../components/NetworkAnalyticsCard.jsx",
+          "specifiers": [
+            "NetworkAnalyticsCard"
+          ]
+        },
+        {
+          "source": "../components/SenderHashCard.jsx",
+          "specifiers": [
+            "SenderHashCard"
+          ]
+        },
+        {
+          "source": "../components/StegoVisualizationCard.jsx",
+          "specifiers": [
+            "StegoVisualizationCard"
+          ]
+        },
+        {
+          "source": "../services/api.js",
+          "specifiers": [
+            "sendStegoImage"
+          ]
+        },
+        {
+          "source": "../utils/format.js",
+          "specifiers": [
+            "formatBytes",
+            "isValidPort"
+          ]
+        }
+      ],
+      "exports": [
+        "SenderDashboard"
+      ],
+      "totalLines": 210,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/services/api.js": {
+      "filePath": "frontend/src/services/api.js",
+      "contentHash": "58e9f8ed83837ce1144655c78c1e2781a10f4315826bd45a12e9d6e5bbd7db8b",
+      "functions": [
+        {
+          "name": "getHealth",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "sendStegoImage",
+          "params": [],
+          "exported": true,
+          "lineCount": 17
+        },
+        {
+          "name": "startReceiver",
+          "params": [
+            "port"
+          ],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "stopReceiver",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "getReceiverStatus",
+          "params": [],
+          "exported": true,
+          "lineCount": 4
+        },
+        {
+          "name": "simulateTamper",
+          "params": [
+            "transferId"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [],
+      "imports": [
+        {
+          "source": "axios",
+          "specifiers": [
+            "axios"
+          ]
+        }
+      ],
+      "exports": [
+        "getHealth",
+        "sendStegoImage",
+        "startReceiver",
+        "stopReceiver",
+        "getReceiverStatus",
+        "simulateTamper"
+      ],
+      "totalLines": 49,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/services/socket.js": {
+      "filePath": "frontend/src/services/socket.js",
+      "contentHash": "f26ce2e3b8fd6447111a9eb618939b3bfa458b9dcefc9fe24cbba5f78c4ff386",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "socket.io-client",
+          "specifiers": [
+            "io"
+          ]
+        }
+      ],
+      "exports": [
+        "socket"
+      ],
+      "totalLines": 6,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/src/styles.css": {
+      "filePath": "frontend/src/styles.css",
+      "contentHash": "046e8b10e130b0c4057757a97688a2dd69e76efc3a5ac648c41f55ea16834f84",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 638,
+      "hasStructuralAnalysis": false
+    },
+    "frontend/src/utils/format.js": {
+      "filePath": "frontend/src/utils/format.js",
+      "contentHash": "4f298d3ac7def3236ed2c57266f2f4b79b48675738bed821be2d315a88a59cc0",
+      "functions": [
+        {
+          "name": "formatBytes",
+          "params": [
+            "bytes"
+          ],
+          "exported": true,
+          "lineCount": 12
+        },
+        {
+          "name": "formatTimestamp",
+          "params": [
+            "value"
+          ],
+          "exported": true,
+          "lineCount": 6
+        },
+        {
+          "name": "isValidPort",
+          "params": [
+            "value"
+          ],
+          "exported": true,
+          "lineCount": 4
+        }
+      ],
+      "classes": [],
+      "imports": [],
+      "exports": [
+        "formatBytes",
+        "formatTimestamp",
+        "isValidPort"
+      ],
+      "totalLines": 25,
+      "hasStructuralAnalysis": true
+    },
+    "frontend/vite.config.js": {
+      "filePath": "frontend/vite.config.js",
+      "contentHash": "471fcc3a31c505aa9cad94a916c711a97730f9a794e6a92c5faaa5fe3ffa7fe7",
+      "functions": [],
+      "classes": [],
+      "imports": [
+        {
+          "source": "vite",
+          "specifiers": [
+            "defineConfig"
+          ]
+        },
+        {
+          "source": "@vitejs/plugin-react",
+          "specifiers": [
+            "react"
+          ]
+        }
+      ],
+      "exports": [],
+      "totalLines": 22,
+      "hasStructuralAnalysis": true
+    },
+    "PROJECT_PHASES.md": {
+      "filePath": "PROJECT_PHASES.md",
+      "contentHash": "b6321e651a6033f25a228ba32bafc0d07d8a1f4df895e9c104a7c2c0426b4e1b",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 466,
+      "hasStructuralAnalysis": true
+    },
+    "README.md": {
+      "filePath": "README.md",
+      "contentHash": "067f2c5dc9ee47e1cac76eb7b76f0e95d943fc9b514d42ee2b26d48f3e1c14d3",
+      "functions": [],
+      "classes": [],
+      "imports": [],
+      "exports": [],
+      "totalLines": 230,
+      "hasStructuralAnalysis": true
+    }
+  }
+}

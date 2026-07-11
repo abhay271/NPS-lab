@@ -1,0 +1,36 @@
+{
+  "issues": [],
+  "warnings": [
+    "Node 'file:.understand-anything/.understandignore' has no edges (orphan)",
+    "Node 'config:.understand-anything/config.json' has no edges (orphan)",
+    "Node 'file:backend/outputs/.gitkeep' has no edges (orphan)",
+    "Node 'config:backend/package.json' has no edges (orphan)",
+    "Node 'file:backend/uploads/.gitkeep' has no edges (orphan)",
+    "Node 'file:frontend/index.html' has no edges (orphan)",
+    "Node 'config:frontend/package.json' has no edges (orphan)",
+    "Node 'file:frontend/vite.config.js' has no edges (orphan)",
+    "Node 'document:PROJECT_PHASES.md' has no edges (orphan)",
+    "Node 'document:README.md' has no edges (orphan)"
+  ],
+  "stats": {
+    "totalNodes": 124,
+    "totalEdges": 144,
+    "totalLayers": 5,
+    "tourSteps": 6,
+    "nodeTypes": {
+      "file": 40,
+      "config": 3,
+      "function": 79,
+      "document": 2
+    },
+    "edgeTypes": {
+      "contains": 79,
+      "imports": 44,
+      "routes": 2,
+      "configures": 1,
+      "calls": 16,
+      "writes_to": 1,
+      "subscribes": 1
+    }
+  }
+}

@@ -1,0 +1,1106 @@
+{
+  "nodes": [
+    {
+      "id": "file:frontend/src/components/ChangedBitTable.jsx",
+      "type": "file",
+      "name": "ChangedBitTable.jsx",
+      "filePath": "frontend/src/components/ChangedBitTable.jsx",
+      "summary": "frontend/src/components/ChangedBitTable.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/ChangedBitTable.jsx:ChangedBitTable",
+      "type": "function",
+      "name": "ChangedBitTable",
+      "filePath": "frontend/src/components/ChangedBitTable.jsx",
+      "summary": "ChangedBitTable is defined in frontend/src/components/ChangedBitTable.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/ChunkLogTable.jsx",
+      "type": "file",
+      "name": "ChunkLogTable.jsx",
+      "filePath": "frontend/src/components/ChunkLogTable.jsx",
+      "summary": "frontend/src/components/ChunkLogTable.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/ChunkLogTable.jsx:ChunkLogTable",
+      "type": "function",
+      "name": "ChunkLogTable",
+      "filePath": "frontend/src/components/ChunkLogTable.jsx",
+      "summary": "ChunkLogTable is defined in frontend/src/components/ChunkLogTable.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/EncryptedMessageCard.jsx",
+      "type": "file",
+      "name": "EncryptedMessageCard.jsx",
+      "filePath": "frontend/src/components/EncryptedMessageCard.jsx",
+      "summary": "frontend/src/components/EncryptedMessageCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/EncryptedMessageCard.jsx:EncryptedMessageCard",
+      "type": "function",
+      "name": "EncryptedMessageCard",
+      "filePath": "frontend/src/components/EncryptedMessageCard.jsx",
+      "summary": "EncryptedMessageCard is defined in frontend/src/components/EncryptedMessageCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/HashVerificationCard.jsx",
+      "type": "file",
+      "name": "HashVerificationCard.jsx",
+      "filePath": "frontend/src/components/HashVerificationCard.jsx",
+      "summary": "frontend/src/components/HashVerificationCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/HashVerificationCard.jsx:HashVerificationCard",
+      "type": "function",
+      "name": "HashVerificationCard",
+      "filePath": "frontend/src/components/HashVerificationCard.jsx",
+      "summary": "HashVerificationCard is defined in frontend/src/components/HashVerificationCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/MultiClientTable.jsx",
+      "type": "file",
+      "name": "MultiClientTable.jsx",
+      "filePath": "frontend/src/components/MultiClientTable.jsx",
+      "summary": "frontend/src/components/MultiClientTable.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/MultiClientTable.jsx:MultiClientTable",
+      "type": "function",
+      "name": "MultiClientTable",
+      "filePath": "frontend/src/components/MultiClientTable.jsx",
+      "summary": "MultiClientTable is defined in frontend/src/components/MultiClientTable.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "type": "file",
+      "name": "NetworkAnalyticsCard.jsx",
+      "filePath": "frontend/src/components/NetworkAnalyticsCard.jsx",
+      "summary": "frontend/src/components/NetworkAnalyticsCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/NetworkAnalyticsCard.jsx:NetworkAnalyticsCard",
+      "type": "function",
+      "name": "NetworkAnalyticsCard",
+      "filePath": "frontend/src/components/NetworkAnalyticsCard.jsx",
+      "summary": "NetworkAnalyticsCard is defined in frontend/src/components/NetworkAnalyticsCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/NetworkAnalyticsCard.jsx:formatNumber",
+      "type": "function",
+      "name": "formatNumber",
+      "filePath": "frontend/src/components/NetworkAnalyticsCard.jsx",
+      "summary": "formatNumber is defined in frontend/src/components/NetworkAnalyticsCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/ReceivedImageCard.jsx",
+      "type": "file",
+      "name": "ReceivedImageCard.jsx",
+      "filePath": "frontend/src/components/ReceivedImageCard.jsx",
+      "summary": "frontend/src/components/ReceivedImageCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/ReceivedImageCard.jsx:ReceivedImageCard",
+      "type": "function",
+      "name": "ReceivedImageCard",
+      "filePath": "frontend/src/components/ReceivedImageCard.jsx",
+      "summary": "ReceivedImageCard is defined in frontend/src/components/ReceivedImageCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/SenderHashCard.jsx",
+      "type": "file",
+      "name": "SenderHashCard.jsx",
+      "filePath": "frontend/src/components/SenderHashCard.jsx",
+      "summary": "frontend/src/components/SenderHashCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/SenderHashCard.jsx:SenderHashCard",
+      "type": "function",
+      "name": "SenderHashCard",
+      "filePath": "frontend/src/components/SenderHashCard.jsx",
+      "summary": "SenderHashCard is defined in frontend/src/components/SenderHashCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/StegoVisualizationCard.jsx",
+      "type": "file",
+      "name": "StegoVisualizationCard.jsx",
+      "filePath": "frontend/src/components/StegoVisualizationCard.jsx",
+      "summary": "frontend/src/components/StegoVisualizationCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/StegoVisualizationCard.jsx:StegoVisualizationCard",
+      "type": "function",
+      "name": "StegoVisualizationCard",
+      "filePath": "frontend/src/components/StegoVisualizationCard.jsx",
+      "summary": "StegoVisualizationCard is defined in frontend/src/components/StegoVisualizationCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/StegoVisualizationCard.jsx:percent",
+      "type": "function",
+      "name": "percent",
+      "filePath": "frontend/src/components/StegoVisualizationCard.jsx",
+      "summary": "percent is defined in frontend/src/components/StegoVisualizationCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/components/TamperDetectionCard.jsx",
+      "type": "file",
+      "name": "TamperDetectionCard.jsx",
+      "filePath": "frontend/src/components/TamperDetectionCard.jsx",
+      "summary": "frontend/src/components/TamperDetectionCard.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "react-component"
+      ]
+    },
+    {
+      "id": "function:frontend/src/components/TamperDetectionCard.jsx:TamperDetectionCard",
+      "type": "function",
+      "name": "TamperDetectionCard",
+      "filePath": "frontend/src/components/TamperDetectionCard.jsx",
+      "summary": "TamperDetectionCard is defined in frontend/src/components/TamperDetectionCard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "react-component",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/main.jsx",
+      "type": "file",
+      "name": "main.jsx",
+      "filePath": "frontend/src/main.jsx",
+      "summary": "frontend/src/main.jsx is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "type": "file",
+      "name": "ReceiverDashboard.jsx",
+      "filePath": "frontend/src/pages/ReceiverDashboard.jsx",
+      "summary": "Receiver dashboard page for controlling the TCP receiver, listing multi-client transfers, inspecting recovered messages, and triggering tamper tests.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "dashboard-page"
+      ]
+    },
+    {
+      "id": "function:frontend/src/pages/ReceiverDashboard.jsx:ReceiverDashboard",
+      "type": "function",
+      "name": "ReceiverDashboard",
+      "filePath": "frontend/src/pages/ReceiverDashboard.jsx",
+      "summary": "ReceiverDashboard is defined in frontend/src/pages/ReceiverDashboard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "dashboard-page",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/pages/ReceiverDashboard.jsx:errorMessage",
+      "type": "function",
+      "name": "errorMessage",
+      "filePath": "frontend/src/pages/ReceiverDashboard.jsx",
+      "summary": "errorMessage is defined in frontend/src/pages/ReceiverDashboard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "dashboard-page",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/pages/SenderDashboard.jsx",
+      "type": "file",
+      "name": "SenderDashboard.jsx",
+      "filePath": "frontend/src/pages/SenderDashboard.jsx",
+      "summary": "Sender dashboard page for selecting PNG covers, entering messages and receiver settings, submitting transfers, and displaying stego/network results.",
+      "language": "javascript",
+      "complexity": "moderate",
+      "tags": [
+        "frontend",
+        "dashboard-page"
+      ]
+    },
+    {
+      "id": "function:frontend/src/pages/SenderDashboard.jsx:SenderDashboard",
+      "type": "function",
+      "name": "SenderDashboard",
+      "filePath": "frontend/src/pages/SenderDashboard.jsx",
+      "summary": "SenderDashboard is defined in frontend/src/pages/SenderDashboard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "dashboard-page",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/pages/SenderDashboard.jsx:errorMessage",
+      "type": "function",
+      "name": "errorMessage",
+      "filePath": "frontend/src/pages/SenderDashboard.jsx",
+      "summary": "errorMessage is defined in frontend/src/pages/SenderDashboard.jsx and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "dashboard-page",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/services/api.js",
+      "type": "file",
+      "name": "api.js",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "Axios client wrapper for backend health, sender transfer, receiver control/status, and tamper simulation endpoints.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "function:frontend/src/services/api.js:getHealth",
+      "type": "function",
+      "name": "getHealth",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "getHealth is defined in frontend/src/services/api.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/services/api.js:sendStegoImage",
+      "type": "function",
+      "name": "sendStegoImage",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "sendStegoImage is defined in frontend/src/services/api.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/services/api.js:startReceiver",
+      "type": "function",
+      "name": "startReceiver",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "startReceiver is defined in frontend/src/services/api.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/services/api.js:stopReceiver",
+      "type": "function",
+      "name": "stopReceiver",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "stopReceiver is defined in frontend/src/services/api.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/services/api.js:getReceiverStatus",
+      "type": "function",
+      "name": "getReceiverStatus",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "getReceiverStatus is defined in frontend/src/services/api.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/services/api.js:simulateTamper",
+      "type": "function",
+      "name": "simulateTamper",
+      "filePath": "frontend/src/services/api.js",
+      "summary": "simulateTamper is defined in frontend/src/services/api.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/src/services/socket.js",
+      "type": "file",
+      "name": "socket.js",
+      "filePath": "frontend/src/services/socket.js",
+      "summary": "Socket.IO client configured for manual connection to the backend live-update channel.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "file:frontend/src/styles.css",
+      "type": "file",
+      "name": "styles.css",
+      "filePath": "frontend/src/styles.css",
+      "summary": "frontend/src/styles.css provides frontend markup or styling for the React dashboard.",
+      "language": "css",
+      "complexity": "complex",
+      "tags": [
+        "frontend",
+        "ui"
+      ]
+    },
+    {
+      "id": "file:frontend/src/utils/format.js",
+      "type": "file",
+      "name": "format.js",
+      "filePath": "frontend/src/utils/format.js",
+      "summary": "frontend/src/utils/format.js is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "function:frontend/src/utils/format.js:formatBytes",
+      "type": "function",
+      "name": "formatBytes",
+      "filePath": "frontend/src/utils/format.js",
+      "summary": "formatBytes is defined in frontend/src/utils/format.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/utils/format.js:formatTimestamp",
+      "type": "function",
+      "name": "formatTimestamp",
+      "filePath": "frontend/src/utils/format.js",
+      "summary": "formatTimestamp is defined in frontend/src/utils/format.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "function:frontend/src/utils/format.js:isValidPort",
+      "type": "function",
+      "name": "isValidPort",
+      "filePath": "frontend/src/utils/format.js",
+      "summary": "isValidPort is defined in frontend/src/utils/format.js and participates in the secure transfer workflow.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend",
+        "function"
+      ]
+    },
+    {
+      "id": "file:frontend/vite.config.js",
+      "type": "file",
+      "name": "vite.config.js",
+      "filePath": "frontend/vite.config.js",
+      "summary": "frontend/vite.config.js is a javascript source file in the secure TCP stego transfer application.",
+      "language": "javascript",
+      "complexity": "simple",
+      "tags": [
+        "frontend"
+      ]
+    },
+    {
+      "id": "document:PROJECT_PHASES.md",
+      "type": "document",
+      "name": "PROJECT_PHASES.md",
+      "filePath": "PROJECT_PHASES.md",
+      "summary": "Planning and project phase documentation for the secure TCP stego transfer application.",
+      "language": "markdown",
+      "complexity": "complex",
+      "tags": [
+        "documentation"
+      ]
+    },
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "Project README describing the secure TCP steganography demo, architecture, setup, TCP framing, crypto pipeline, capacity math, and tamper demonstration.",
+      "language": "markdown",
+      "complexity": "complex",
+      "tags": [
+        "documentation"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:frontend/src/components/ChangedBitTable.jsx",
+      "target": "function:frontend/src/components/ChangedBitTable.jsx:ChangedBitTable",
+      "type": "contains",
+      "description": "frontend/src/components/ChangedBitTable.jsx defines ChangedBitTable.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/ChunkLogTable.jsx",
+      "target": "function:frontend/src/components/ChunkLogTable.jsx:ChunkLogTable",
+      "type": "contains",
+      "description": "frontend/src/components/ChunkLogTable.jsx defines ChunkLogTable.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/ChunkLogTable.jsx",
+      "target": "file:frontend/src/utils/format.js",
+      "type": "imports",
+      "description": "frontend/src/components/ChunkLogTable.jsx imports frontend/src/utils/format.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/EncryptedMessageCard.jsx",
+      "target": "function:frontend/src/components/EncryptedMessageCard.jsx:EncryptedMessageCard",
+      "type": "contains",
+      "description": "frontend/src/components/EncryptedMessageCard.jsx defines EncryptedMessageCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/HashVerificationCard.jsx",
+      "target": "function:frontend/src/components/HashVerificationCard.jsx:HashVerificationCard",
+      "type": "contains",
+      "description": "frontend/src/components/HashVerificationCard.jsx defines HashVerificationCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/MultiClientTable.jsx",
+      "target": "function:frontend/src/components/MultiClientTable.jsx:MultiClientTable",
+      "type": "contains",
+      "description": "frontend/src/components/MultiClientTable.jsx defines MultiClientTable.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/MultiClientTable.jsx",
+      "target": "file:frontend/src/utils/format.js",
+      "type": "imports",
+      "description": "frontend/src/components/MultiClientTable.jsx imports frontend/src/utils/format.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "target": "function:frontend/src/components/NetworkAnalyticsCard.jsx:NetworkAnalyticsCard",
+      "type": "contains",
+      "description": "frontend/src/components/NetworkAnalyticsCard.jsx defines NetworkAnalyticsCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "target": "function:frontend/src/components/NetworkAnalyticsCard.jsx:formatNumber",
+      "type": "contains",
+      "description": "frontend/src/components/NetworkAnalyticsCard.jsx defines formatNumber.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "target": "file:frontend/src/utils/format.js",
+      "type": "imports",
+      "description": "frontend/src/components/NetworkAnalyticsCard.jsx imports frontend/src/utils/format.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/ReceivedImageCard.jsx",
+      "target": "function:frontend/src/components/ReceivedImageCard.jsx:ReceivedImageCard",
+      "type": "contains",
+      "description": "frontend/src/components/ReceivedImageCard.jsx defines ReceivedImageCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/SenderHashCard.jsx",
+      "target": "function:frontend/src/components/SenderHashCard.jsx:SenderHashCard",
+      "type": "contains",
+      "description": "frontend/src/components/SenderHashCard.jsx defines SenderHashCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/StegoVisualizationCard.jsx",
+      "target": "function:frontend/src/components/StegoVisualizationCard.jsx:StegoVisualizationCard",
+      "type": "contains",
+      "description": "frontend/src/components/StegoVisualizationCard.jsx defines StegoVisualizationCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/StegoVisualizationCard.jsx",
+      "target": "function:frontend/src/components/StegoVisualizationCard.jsx:percent",
+      "type": "contains",
+      "description": "frontend/src/components/StegoVisualizationCard.jsx defines percent.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/components/TamperDetectionCard.jsx",
+      "target": "function:frontend/src/components/TamperDetectionCard.jsx:TamperDetectionCard",
+      "type": "contains",
+      "description": "frontend/src/components/TamperDetectionCard.jsx defines TamperDetectionCard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/main.jsx",
+      "target": "file:frontend/src/styles.css",
+      "type": "imports",
+      "description": "frontend/src/main.jsx imports frontend/src/styles.css.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "function:frontend/src/pages/ReceiverDashboard.jsx:ReceiverDashboard",
+      "type": "contains",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx defines ReceiverDashboard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "function:frontend/src/pages/ReceiverDashboard.jsx:errorMessage",
+      "type": "contains",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx defines errorMessage.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/components/EncryptedMessageCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/components/EncryptedMessageCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/components/HashVerificationCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/components/HashVerificationCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/components/MultiClientTable.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/components/MultiClientTable.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/components/NetworkAnalyticsCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/components/ReceivedImageCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/components/ReceivedImageCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/components/TamperDetectionCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/components/TamperDetectionCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/services/api.js",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/services/api.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/services/socket.js",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/services/socket.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/utils/format.js",
+      "type": "imports",
+      "description": "frontend/src/pages/ReceiverDashboard.jsx imports frontend/src/utils/format.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "function:frontend/src/pages/SenderDashboard.jsx:SenderDashboard",
+      "type": "contains",
+      "description": "frontend/src/pages/SenderDashboard.jsx defines SenderDashboard.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "function:frontend/src/pages/SenderDashboard.jsx:errorMessage",
+      "type": "contains",
+      "description": "frontend/src/pages/SenderDashboard.jsx defines errorMessage.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/components/ChangedBitTable.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/components/ChangedBitTable.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/components/ChunkLogTable.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/components/ChunkLogTable.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/components/NetworkAnalyticsCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/components/NetworkAnalyticsCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/components/SenderHashCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/components/SenderHashCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/components/StegoVisualizationCard.jsx",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/components/StegoVisualizationCard.jsx.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/services/api.js",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/services/api.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/utils/format.js",
+      "type": "imports",
+      "description": "frontend/src/pages/SenderDashboard.jsx imports frontend/src/utils/format.js.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/services/api.js",
+      "target": "function:frontend/src/services/api.js:getHealth",
+      "type": "contains",
+      "description": "frontend/src/services/api.js defines getHealth.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/services/api.js",
+      "target": "function:frontend/src/services/api.js:sendStegoImage",
+      "type": "contains",
+      "description": "frontend/src/services/api.js defines sendStegoImage.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/services/api.js",
+      "target": "function:frontend/src/services/api.js:startReceiver",
+      "type": "contains",
+      "description": "frontend/src/services/api.js defines startReceiver.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/services/api.js",
+      "target": "function:frontend/src/services/api.js:stopReceiver",
+      "type": "contains",
+      "description": "frontend/src/services/api.js defines stopReceiver.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/services/api.js",
+      "target": "function:frontend/src/services/api.js:getReceiverStatus",
+      "type": "contains",
+      "description": "frontend/src/services/api.js defines getReceiverStatus.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/services/api.js",
+      "target": "function:frontend/src/services/api.js:simulateTamper",
+      "type": "contains",
+      "description": "frontend/src/services/api.js defines simulateTamper.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/utils/format.js",
+      "target": "function:frontend/src/utils/format.js:formatBytes",
+      "type": "contains",
+      "description": "frontend/src/utils/format.js defines formatBytes.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/utils/format.js",
+      "target": "function:frontend/src/utils/format.js:formatTimestamp",
+      "type": "contains",
+      "description": "frontend/src/utils/format.js defines formatTimestamp.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/utils/format.js",
+      "target": "function:frontend/src/utils/format.js:isValidPort",
+      "type": "contains",
+      "description": "frontend/src/utils/format.js defines isValidPort.",
+      "weight": 1,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/SenderDashboard.jsx",
+      "target": "file:frontend/src/services/api.js",
+      "type": "calls",
+      "description": "Sender dashboard submits transfer requests through the API client.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/services/api.js",
+      "type": "calls",
+      "description": "Receiver dashboard starts, stops, polls, and tampers transfers through the API client.",
+      "weight": 0.7,
+      "direction": "forward"
+    },
+    {
+      "source": "file:frontend/src/pages/ReceiverDashboard.jsx",
+      "target": "file:frontend/src/services/socket.js",
+      "type": "subscribes",
+      "description": "Receiver dashboard listens for transfer progress events.",
+      "weight": 0.7,
+      "direction": "forward"
+    }
+  ],
+  "batchFiles": [
+    {
+      "path": "frontend/src/components/ChangedBitTable.jsx",
+      "language": "javascript",
+      "sizeLines": 63,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/ChunkLogTable.jsx",
+      "language": "javascript",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/EncryptedMessageCard.jsx",
+      "language": "javascript",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/HashVerificationCard.jsx",
+      "language": "javascript",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/MultiClientTable.jsx",
+      "language": "javascript",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/NetworkAnalyticsCard.jsx",
+      "language": "javascript",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/ReceivedImageCard.jsx",
+      "language": "javascript",
+      "sizeLines": 26,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/SenderHashCard.jsx",
+      "language": "javascript",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/StegoVisualizationCard.jsx",
+      "language": "javascript",
+      "sizeLines": 130,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/components/TamperDetectionCard.jsx",
+      "language": "javascript",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/main.jsx",
+      "language": "javascript",
+      "sizeLines": 11,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/pages/ReceiverDashboard.jsx",
+      "language": "javascript",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/pages/SenderDashboard.jsx",
+      "language": "javascript",
+      "sizeLines": 209,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/services/api.js",
+      "language": "javascript",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/services/socket.js",
+      "language": "javascript",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "language": "css",
+      "sizeLines": 637,
+      "fileCategory": "markup"
+    },
+    {
+      "path": "frontend/src/utils/format.js",
+      "language": "javascript",
+      "sizeLines": 24,
+      "fileCategory": "code"
+    },
+    {
+      "path": "frontend/vite.config.js",
+      "language": "javascript",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "PROJECT_PHASES.md",
+      "language": "markdown",
+      "sizeLines": 465,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 229,
+      "fileCategory": "docs"
+    }
+  ]
+}

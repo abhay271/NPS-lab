@@ -423,6 +423,40 @@ Execute Phase 12. Polish UI for presentation. No new major features.
 
 ---
 
+## Phase 13: Stego Visualization and Attack Mode
+
+**Command:**
+
+```text
+Execute Phase 13. Add visual steganography reveal tools and attack-mode demos.
+```
+
+**Goal:** Make the hidden-data behavior visually obvious for presentations without changing the cryptographic pipeline.
+
+**Sender visualization:**
+- [x] Show original cover PNG and generated stego PNG side by side.
+- [x] Add a draggable before/after comparator.
+- [x] Generate an RGB LSB heatmap where changed pixels glow.
+- [x] Show changed pixels, changed bits, percent of image touched, and payload density.
+- [x] Add a reveal slider that amplifies hidden-bit differences for explanation.
+
+**Receiver / attack mode:**
+- Add buttons for controlled attack demos:
+  - Flip hidden RGB LSBs
+  - Change AES-GCM auth tag
+  - Change sender SHA-256 hash
+  - Use wrong public key / wrong derived key
+- Show which defense catches each attack: SHA-256, AES-GCM, ECDH mismatch, or message recovery blocked.
+
+**Acceptance:**
+- Cover and stego images look visually identical in normal preview.
+- Heatmap clearly marks where payload bits were embedded.
+- Comparator and heatmap do not alter transfer data.
+- Attack mode demonstrates failures without breaking normal transfers.
+- Existing Phase 12 end-to-end, multi-client, and tamper demos still work.
+
+---
+
 ## Recommended Codex Usage Pattern
 
 ```text
